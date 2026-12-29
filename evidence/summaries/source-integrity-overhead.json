@@ -1,0 +1,68 @@
+{
+  "unit": "ms",
+  "measurement": "median",
+  "sources": [
+    {
+      "artifact": "project/SOURCE_INTEGRITY_ENHANCEMENT_REPORT.md",
+      "sha256": "9839fd0eb3feb4f10ca77a064457959547da0f5830436a9275a0f34c4bde5683"
+    },
+    {
+      "artifact": "project/PHASE_1_DETERMINISTIC_REEVALUATION_REPORT.md",
+      "sha256": "406475f4c01bf1a0de93021d2ecffcb982059ee2e302b0c0327ba7e04c17d243"
+    },
+    {
+      "artifact": "audit/phase1-deterministic/pytest.txt",
+      "sha256": "67562e64ba4ecc76aa8aa9b2e301f3d2fde915505a93b0d6b6545e08f22294ed"
+    }
+  ],
+  "campaigns": [
+    {
+      "campaign": "original-enhancement",
+      "healthy_ms": [
+        147.637,
+        401.793
+      ],
+      "route_recovery_ms": [
+        273.464,
+        463.927
+      ],
+      "healthy_tool_calls": [
+        2,
+        6
+      ],
+      "healthy_evidence_calls": [
+        1,
+        5
+      ],
+      "healthy_delta_ms": 254.156,
+      "healthy_relative_percent": 172.1492579773363
+    },
+    {
+      "campaign": "phase1-deterministic-recheck",
+      "healthy_ms": [
+        130.71,
+        372.282
+      ],
+      "route_recovery_ms": [
+        252.226,
+        427.962
+      ],
+      "healthy_tool_calls": [
+        2,
+        6
+      ],
+      "healthy_evidence_calls": [
+        1,
+        5
+      ],
+      "healthy_delta_ms": 241.572,
+      "healthy_relative_percent": 184.8152398439293,
+      "healthy_repeats_per_arm": 10
+    }
+  ],
+  "order": [
+    "source_off",
+    "source_on"
+  ],
+  "note": "Separate campaigns. Measurements are not pooled."
+}

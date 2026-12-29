@@ -1,0 +1,23 @@
+{
+  "cohort": "toolmisuse-historical-pilot",
+  "family": "toolmisusebench",
+  "mode": "live",
+  "target_scenarios": 12,
+  "observed_scenarios": 12,
+  "terminal_arms": 24,
+  "sources": [
+    {
+      "artifact": "project/results/runs/toolmisuse-groq-paired-v1.jsonl",
+      "sha256": "f1d951e9ff3e835170fa683823eb6ad76ebbb51565e2ace92a2311ba8ef725af"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "b6ee3412f98d2058ee487e182a72b26c58046d51",
+      "dataset_digest": "3cdc5838c114b5bad98cf6547ce7ca35b6eb44a14caa208ff2499e6edd96f8d9",
+      "split": "test_public",
+      "model": "openai/gpt-oss-120b"
+    }
+  ],
+  "scope": "Historical live public retrieval cohort; separate schedule and source provenance."
+}

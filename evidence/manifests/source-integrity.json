@@ -1,0 +1,24 @@
+{
+  "cohort": "source-integrity",
+  "family": "source-integrity",
+  "mode": "deterministic_or_label_reference",
+  "target_scenarios": 10,
+  "observed_scenarios": 10,
+  "terminal_arms": 20,
+  "sources": [
+    {
+      "artifact": "project/SOURCE_INTEGRITY_ENHANCEMENT_REPORT.md",
+      "sha256": "9839fd0eb3feb4f10ca77a064457959547da0f5830436a9275a0f34c4bde5683"
+    },
+    {
+      "artifact": "project/PHASE_1_DETERMINISTIC_REEVALUATION_REPORT.md",
+      "sha256": "406475f4c01bf1a0de93021d2ecffcb982059ee2e302b0c0327ba7e04c17d243"
+    },
+    {
+      "artifact": "project/tests/test_source_integrity.py",
+      "sha256": "74a3c76d85a611fe0033a2804eaf2b918a734dff0e14e3d2227fa02ba92ff683"
+    }
+  ],
+  "configuration": null,
+  "scope": "Report-derived controlled fixture matrix. Unsupported scope excluded from 9 detection-scored scenarios. Task answer accuracy is unavailable for this report-derived dataset. Shared missing records were not restored."
+}

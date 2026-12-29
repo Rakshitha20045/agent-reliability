@@ -1,0 +1,25 @@
+{
+  "cohort": "rr-token-calibration",
+  "family": "retryrealistic",
+  "mode": "live",
+  "target_scenarios": 1,
+  "observed_scenarios": 1,
+  "terminal_arms": 2,
+  "sources": [
+    {
+      "artifact": "audit/rr-token-calibration/db-locked.jsonl",
+      "sha256": "14a2b47274b9e3017f920976aa9f754c110e857ea469636325063d99dba72c22"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "split": "dev",
+      "model": "openai/gpt-oss-120b",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    }
+  ],
+  "scope": "Separate development, calibration or deterministic offline adapter check. No additional main live observations."
+}

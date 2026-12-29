@@ -1,0 +1,35 @@
+name: agent-reliability
+services:
+  db:
+    image: postgres:16-alpine@sha256:38fc304aa5b136f221507ef048367b45c83eb46f171b72bb944de128966a79d6
+    environment:
+      POSTGRES_DB: retail
+      POSTGRES_USER: retail_admin
+      POSTGRES_PASSWORD: admin_local
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - retail:/var/lib/postgresql/data
+      - ./infra/init.sql:/docker-entrypoint-initdb.d/10-retail.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U retail_admin -d retail"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+  api:
+    build: .
+    profiles: ["api"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://retail_reader:reader_local@db:5432/retail
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "/app/.venv/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=3).close()"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+volumes:
+  retail:

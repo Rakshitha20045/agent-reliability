@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light;--cream:#FAF7F2;--brown:#694A47;--paper:#FFFDFA;--shade:#F0E8E0;--line:#E2DAD2;--ink:#332E2B}
+*{box-sizing:border-box}
+html{overflow-y:hidden}
+body{margin:0;padding:2px;color:var(--ink);font:14px/1.5 system-ui,sans-serif}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+h2,h3{color:var(--brown);margin:0 0 6px}h2{font-size:19px}h3{font-size:16px}p{margin:4px 0 8px}
+.controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+button,select{border:1px solid var(--brown);background:var(--paper);color:var(--ink);border-radius:6px;font:inherit;padding:5px 9px}
+button{cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--shade)}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--brown);outline-offset:2px}
+.canvas{overflow-x:auto;overflow-y:hidden;border:1px solid #E2DAD2;border-radius:8px;background:#FAF7F2}
+svg{display:block;width:100%;min-width:610px;height:auto}
+.node rect{fill:var(--paper);stroke:var(--line);stroke-width:1.5}
+.node text{pointer-events:none;fill:var(--ink);font-size:13px;font-weight:650}
+.node{cursor:pointer}.node:hover rect,.node:focus rect,.node.selected rect{stroke:var(--brown);stroke-width:3}
+.node.active rect{fill:var(--shade);stroke:var(--brown);stroke-width:2.5}
+.edge{fill:none;stroke:#907772;stroke-width:1.6;marker-end:url(#arrow)}
+.edge.optional{stroke-dasharray:6 5}
+.edge.active{stroke:var(--brown);stroke-width:3;stroke-dasharray:8 5;animation:signal .9s linear infinite;animation-play-state:paused}
+.playing .edge.active{animation-play-state:running}
+.edge-label{fill:#654b43;font-size:11px}
+@keyframes signal{to{stroke-dashoffset:-26}}
+@media(prefers-reduced-motion:reduce){.edge.active{animation:none}}
+
+.view-toggle{display:flex;flex-wrap:wrap;align-items:center;gap:2px;border:0;padding:2px;background:var(--shade);border-radius:6px;margin:0}
+.view-toggle button{border-color:transparent;background:transparent;padding:4px 8px}
+.view-toggle button[aria-pressed=true]{background:var(--paper);border-color:var(--line);font-weight:650}
+.panel{margin-top:10px}.state{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.state span{padding:3px 7px;background:#F0E8E0;border-radius:6px;font-size:12px}.subtle{color:#664f48;font-size:13px}.panel dl{display:grid;grid-template-columns:85px minmax(0,1fr);gap:3px 9px;margin:8px 0}.panel dt{font-weight:700}.panel dd{margin:0;overflow-wrap:anywhere}
+details{margin-top:8px}summary{cursor:pointer;font-weight:650;color:var(--brown)}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#F0E8E0;padding:8px}
+@media(max-width:650px){.canvas::before{content:"Scroll the diagram sideways to see every component.";display:block;color:#654b43;font-size:12px;padding:5px 8px}}
+</style>
+</head>
+<body><section aria-labelledby="heading">
+<h2 id="heading"></h2>
+<div class="controls" id="controls" hidden>
+<button id="prev" type="button">Previous</button><button id="play" type="button">Play</button><button id="pause" type="button">Pause</button><button id="replay" type="button">Replay</button><button id="next" type="button">Next</button>
+<label>Speed <select id="speed"><option value="1900">1×</option><option value="950">2×</option><option value="3800">½×</option></select></label>
+<div class="view-toggle" role="group" aria-label="Playback detail">
+<button id="simple" type="button" aria-pressed="true">Simple View</button>
+<button id="technical" type="button" aria-pressed="false">Technical Details</button>
+</div>
+<span id="counter" role="status"></span></div>
+<div class="state" id="state" aria-label="Recorded run state"></div>
+<div class="canvas" tabindex="0" aria-label="Scrollable system flow">
+<svg viewBox="0 0 920 375" role="group" aria-label="Connected framework components">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#694A47"/></marker></defs>
+<g id="edges"></g><g id="nodes"></g></svg></div>
+<div class="panel">
+<p class="subtle" id="component"></p>
+<div id="observation" aria-live="polite"><h3 id="step"></h3><p id="why"></p>
+<dl id="facts"></dl></div>
+<details id="raw"><summary>Recorded event</summary><pre id="json"></pre></details>
+</div></section>
+<script type="application/json" id="data">__FLOW_DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("data").textContent);
+const mainPositions={intent:[20,24],model:[228,24],workflow:[436,24],gateway:[660,24],rest:[560,117],sql:[756,117],store:[660,202],verify:[392,202],reference:[20,202],plan:[392,113],answer:[392,306],events:[660,306]};
+const mainLinks=[
+["intent","workflow","M 180 47 H 195 V 12 H 513 V 24","Reviewed scope",307,11],
+["model","workflow","M 388 47 H 436",""],
+["workflow","model","M 436 61 H 388",""],
+["workflow","gateway","M 596 47 H 660",""],
+["gateway","rest","M 699 70 V 91 H 614 V 117",""],
+["gateway","sql","M 784 70 V 91 H 834 V 117",""],
+["rest","gateway","M 642 117 V 100 H 722 V 70",""],
+["sql","gateway","M 864 117 V 85 H 807 V 70",""],
+["rest","store","M 619 163 V 187 H 699 V 202",""],
+["sql","store","M 833 163 V 187 H 785 V 202",""],
+["gateway","verify","M 663 70 H 648 V 218 H 552","Observation",570,211],
+["reference","verify","M 180 225 H 392","Independent evidence",226,219,true],
+["verify","plan","M 418 202 V 159",""],
+["verify","gateway","M 545 202 V 173 H 651 V 70","",0,0,true],
+["plan","gateway","M 552 134 H 575 V 78 H 674 V 70",""],
+["verify","answer","M 472 248 V 306",""],
+["answer","events","M 552 329 H 660",""],
+["workflow","answer","M 444 70 H 360 V 329 H 392","Finalization",287,324,true]
+];
+const positions=data.diagram?.positions||mainPositions;
+const links=data.diagram?.links||mainLinks;
+const el=id=>document.getElementById(id), ns="http://www.w3.org/2000/svg";
+const svg=(name,attributes)=>{const node=document.createElementNS(ns,name);for(const [key,value] of Object.entries(attributes))node.setAttribute(key,value);return node};
+let index=0,timer,selected="",engineering=false;
+el("heading").textContent=data.label;
+if(data.diagram)document.querySelector("svg").setAttribute("viewBox",data.diagram.viewBox);
+for(const [from,to,d,label,x,y,optional] of links){
+ const path=svg("path",{d,class:"edge"+(optional?" optional":"")});
+ path.dataset.from=from;path.dataset.to=to;el("edges").append(path);
+ if(label){const text=svg("text",{x,y,class:"edge-label"});text.textContent=label;el("edges").append(text)}
+}
+for(const [key,[x,y]] of Object.entries(positions)){
+ const name=data.nodes[key][0],g=svg("g",{class:"node",role:"button",tabindex:0,"aria-label":name,"aria-pressed":"false",transform:`translate(${x} ${y})`});
+ g.dataset.key=key;
+ const tooltip=svg("title",{});tooltip.textContent=data.nodes[key][1];g.append(tooltip);
+ g.append(svg("rect",{width:160,height:46,rx:8}));
+ const text=svg("text",{x:80,y:28,"text-anchor":"middle"});text.textContent=name;g.append(text);
+ function select(){selected=key;render()}
+ g.addEventListener("click",select);g.addEventListener("focus",select);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select()}});
+ el("nodes").append(g);
+}
+const plain={
+ fallback:"switch to the other tool",targeted:"fetch missing records",retry:"retry the read",
+ continue:"read the next pages",scoped_evidence_agrees:"the records match the verification evidence",
+ missing_rows:"records are missing", scoped_evidence:"verified against scoped evidence",
+ authz_denied:"authorization denied",ambiguous_error:"ambiguous tool error",
+ answer_vetoed:"answer rejected",invalid_json:"invalid tool response",recovered:"recovered and verified",
+ page:"read a page",search_docs:"search documents",get_doc:"retrieve a document"
+};
+function describe(value, key=""){
+ if(value==null||value===""){
+  return ["country","stock_code"].includes(key)?"no filter applied":"Not recorded";
+ }
+ if(!engineering && typeof value==="string" && Object.hasOwn(plain,value))return plain[value];
+ if(typeof value!=="object")return String(value).replaceAll("_"," ");
+ if(Array.isArray(value))return value.length?value.map(describe).join("; "):"None recorded";
+ const entries=Object.entries(value);return entries.length?entries.map(([key,v])=>`${key.replaceAll("_"," ")}: ${describe(v,key)}`).join(" · "):"Not recorded";
+}
+function render(){
+ const frame=data.frames[index],active=frame?.node, path=frame?.path||[];
+ const current=selected||active||Object.keys(data.nodes)[0];
+ for(const node of el("nodes").children){
+  node.classList.toggle("active",node.dataset.key===active||path.includes(node.dataset.key));
+  node.classList.toggle("selected",node.dataset.key===current);
+  node.setAttribute("aria-pressed",String(node.dataset.key===current));
+ }
+ for(const edge of el("edges").querySelectorAll("path")){
+  edge.classList.toggle("active",path.some((n,i)=>n===edge.dataset.from&&path[i+1]===edge.dataset.to));
+ }
+ el("component").textContent=data.nodes[current].join(" · ");
+ el("step").textContent=frame?.title||"Explore a component";
+ el("why").textContent=frame?.why||"Select a component to see its role. Arrows show how information moves between components.";
+ el("facts").replaceChildren();
+ el("state").replaceChildren();
+ for(const [key,value] of Object.entries(frame?.state||{})){
+  const item=document.createElement("span");item.textContent=key+": "+(engineering?value:Object.hasOwn(plain,value)?plain[value]:value);el("state").append(item);
+ }
+ el("raw").hidden=!frame||!engineering;
+ if(!frame)return;
+ el("counter").textContent=`Step ${index+1} of ${data.frames.length}`;
+ el("prev").disabled=index===0;el("next").disabled=index===data.frames.length-1;
+ const guidedInput=frame.input&&typeof frame.input==="object"&&frame.input.action
+  ? [frame.input.tool,frame.input.action,frame.input.requested_results!=null?`up to ${frame.input.requested_results} results`:null,frame.input.document_requested?"document requested":null].filter(Boolean).map(describe).join(" · ")
+  : describe(frame.input);
+ const shortEvidence=Object.fromEntries(Object.entries(frame.evidence).filter(([key])=>["count","observed_count","expected_count"].includes(key)));
+ const simpleResult=Object.fromEntries(Object.entries(frame.result).filter(([key])=>!["reason","confidence","observation_available"].includes(key)));
+ const fields={
+  Input:engineering?describe(frame.input):guidedInput,
+  Output:describe(engineering?frame.result:simpleResult),
+  Evidence:describe(engineering?frame.evidence:shortEvidence),
+  "Recovery ranking":engineering&&frame.detail.event==="plan"
+   ? "Eligible actions are ordered by estimated calls minus benefit, lowest first. "+(frame.ranked.length?describe(frame.ranked):"Per-candidate scores were not recorded.")
+   : "Not recorded",
+  Next:data.frames[index+1]?.title||"End of recorded stream"
+ };
+ for(const [key,value] of Object.entries(fields)){
+  if(value==="Not recorded")continue;
+  const dt=document.createElement("dt"),dd=document.createElement("dd");dt.textContent=key;dd.textContent=value;el("facts").append(dt,dd);
+ }
+ el("json").textContent=JSON.stringify(frame.detail,null,2);
+}
+function pause(){
+ clearInterval(timer);timer=null;
+ document.body.classList.remove("playing");
+ el("play").disabled=data.frames.length<2;
+ el("pause").disabled=true;
+}
+function move(delta){
+ index=Math.min(data.frames.length-1,Math.max(0,index+delta));selected="";render();
+ const canvas=document.querySelector(".canvas"), active=el("nodes").querySelector(`[data-key="${data.frames[index].node}"]`);
+ if(active&&canvas.scrollWidth>canvas.clientWidth){
+  const box=active.getBoundingClientRect(), viewport=canvas.getBoundingClientRect();
+  if(box.right>viewport.right||box.left<viewport.left){
+   const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+   canvas.scrollTo({left:canvas.scrollLeft+box.left-viewport.left-12,behavior:reduced?"instant":"smooth"});
+  }
+ }
+ if(index===data.frames.length-1)pause();
+}
+function play(){
+ if(data.frames.length<2)return;
+ pause();
+ if(index===data.frames.length-1){index=0;selected="";render()}
+ document.body.classList.add("playing");
+ el("play").disabled=true;el("pause").disabled=false;
+ timer=setInterval(()=>move(1),Number(el("speed").value));
+}
+el("controls").style.display=data.frames.length?"flex":"none";
+el("replay").disabled=data.frames.length<2;
+window.addEventListener("pagehide",pause);
+el("prev").onclick=()=>{pause();move(-1)};el("next").onclick=()=>{pause();move(1)};
+el("play").onclick=play;el("pause").onclick=pause;el("replay").onclick=()=>{index=0;selected="";render();play()};
+el("speed").onchange=()=>{if(timer)play()};
+function changeMode(value){
+ engineering=value;
+ el("simple").setAttribute("aria-pressed",String(!value));
+ el("technical").setAttribute("aria-pressed",String(value));
+ render();
+}
+el("simple").onclick=()=>changeMode(false);el("technical").onclick=()=>changeMode(true);
+pause();render();
+</script>
+</body></html>

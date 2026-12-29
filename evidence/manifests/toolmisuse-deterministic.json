@@ -1,0 +1,24 @@
+{
+  "cohort": "toolmisuse-deterministic",
+  "family": "toolmisusebench",
+  "mode": "deterministic_or_label_reference",
+  "target_scenarios": 324,
+  "observed_scenarios": 324,
+  "terminal_arms": 648,
+  "sources": [
+    {
+      "artifact": "audit/phase1-deterministic/toolmisuse.jsonl",
+      "sha256": "0e758e580db58023996ae0e05c98644d2df08377dfeaf499321088fd5e1e21a9"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "b6ee3412f98d2058ee487e182a72b26c58046d51",
+      "protocol": "a361411999ef218686c101a300b0efe6739f08d473c791515b9ced58bd3cad58",
+      "dataset_digest": "3cdc5838c114b5bad98cf6547ce7ca35b6eb44a14caa208ff2499e6edd96f8d9",
+      "split": "test_public",
+      "model": "upstream instruction_parser"
+    }
+  ],
+  "scope": "Fixed-policy public retrieval, Phase 1 re-evaluation with historical transcript parity. No live model inference."
+}

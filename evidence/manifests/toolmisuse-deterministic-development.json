@@ -1,0 +1,23 @@
+{
+  "cohort": "toolmisuse-deterministic-development",
+  "family": "toolmisusebench",
+  "mode": "deterministic_or_label_reference",
+  "target_scenarios": null,
+  "observed_scenarios": 216,
+  "terminal_arms": 432,
+  "sources": [
+    {
+      "artifact": "project/results/runs/toolmisuse-development-paired.jsonl",
+      "sha256": "b73871a42669952722f85a44cd607380f7562f9f7fe15b1e903ff525a0568eed"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "b6ee3412f98d2058ee487e182a72b26c58046d51",
+      "dataset_digest": "b03b394dbe3cec3630554ee199e1a6b10d24f0929f4c36ff9145e4032c414b1a",
+      "split": "dev",
+      "model": "upstream instruction_parser"
+    }
+  ],
+  "scope": "Development split fixed-policy evidence; distinct from public held-out retrieval."
+}

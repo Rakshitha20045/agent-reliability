@@ -1,0 +1,1581 @@
+{
+  "coverage": {
+    "observed_scenarios": 10,
+    "target_scenarios": 10,
+    "pending_scenarios": 0
+  },
+  "arms": {
+    "source_off": {
+      "terminal_arms": 10,
+      "provenance": {
+        "deterministic": 10
+      },
+      "accuracy": null,
+      "detection_recall": {
+        "numerator": 1,
+        "denominator": 7,
+        "value": 0.14285714285714285
+      },
+      "detection_precision": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      },
+      "own_exposure_recovery": {
+        "numerator": 1,
+        "denominator": 7,
+        "value": 0.14285714285714285
+      },
+      "clean_false_positive_rate": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0.0
+      },
+      "incorrect_completion_rate": null,
+      "known_budget_stop_rate": null,
+      "estimated_usage": {
+        "api_requests": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "estimated_usd": null
+      },
+      "terminal_measurements": {
+        "tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "evidence_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "attempted_tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "model_events": {
+          "sum": null,
+          "mean": null
+        }
+      },
+      "latency": {
+        "latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        },
+        "paced_latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        }
+      },
+      "status_counts": {
+        "reported_fixture_result": 10
+      }
+    },
+    "source_on": {
+      "terminal_arms": 10,
+      "provenance": {
+        "deterministic": 10
+      },
+      "accuracy": null,
+      "detection_recall": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "detection_precision": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "own_exposure_recovery": {
+        "numerator": 1,
+        "denominator": 7,
+        "value": 0.14285714285714285
+      },
+      "clean_false_positive_rate": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0.0
+      },
+      "incorrect_completion_rate": null,
+      "known_budget_stop_rate": null,
+      "estimated_usage": {
+        "api_requests": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "estimated_usd": null
+      },
+      "terminal_measurements": {
+        "tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "evidence_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "attempted_tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "model_events": {
+          "sum": null,
+          "mean": null
+        }
+      },
+      "latency": {
+        "latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        },
+        "paced_latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        }
+      },
+      "status_counts": {
+        "reported_fixture_result": 10
+      }
+    }
+  },
+  "by_condition": {
+    "dataset_version_mismatch": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "healthy": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "identity_replacement": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "ingest_omission": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "legitimate_duplicates": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "modified_values": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "post_ingest_deletion": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "rest_only_corruption": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "shared_incomplete": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    },
+    "unsupported_scope": {
+      "source_off": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      },
+      "source_on": {
+        "terminal_arms": 1,
+        "provenance": {
+          "deterministic": 1
+        },
+        "accuracy": null,
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 1
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "baseline": "source_off",
+      "framework": "source_on",
+      "paired_scenarios": 10,
+      "matched_faults": 0,
+      "matched_recovery": {
+        "baseline": null,
+        "framework": null,
+        "change": null
+      },
+      "baseline_metrics": {
+        "terminal_arms": 10,
+        "provenance": {
+          "deterministic": 10
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 1,
+          "denominator": 7,
+          "value": 0.14285714285714285
+        },
+        "detection_precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 1,
+          "denominator": 7,
+          "value": 0.14285714285714285
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 10
+        }
+      },
+      "framework_metrics": {
+        "terminal_arms": 10,
+        "provenance": {
+          "deterministic": 10
+        },
+        "accuracy": null,
+        "detection_recall": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 1,
+          "denominator": 7,
+          "value": 0.14285714285714285
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": null,
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_usd": null
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "evidence_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": null,
+            "mean": null
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "reported_fixture_result": 10
+        }
+      },
+      "rates_change": {
+        "accuracy": null,
+        "detection_recall": {
+          "absolute": 0.8571428571428572,
+          "percentage_points": 85.71428571428572,
+          "relative_percent": 600.0000000000001
+        },
+        "detection_precision": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "own_exposure_recovery": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "clean_false_positive_rate": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": null
+        },
+        "incorrect_completion_rate": null
+      },
+      "usage_change": {
+        "api_requests": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "estimated_usd": null
+      },
+      "latency_median_change": {
+        "latency_ms": null,
+        "paced_latency_ms": null
+      },
+      "mean_call_change": {
+        "tool_calls": null,
+        "evidence_calls": null,
+        "attempted_tool_calls": null,
+        "model_events": null
+      }
+    }
+  ]
+}

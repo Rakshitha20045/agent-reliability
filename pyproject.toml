@@ -1,0 +1,40 @@
+[project]
+name = "agent-reliability"
+version = "0.1.0"
+description = "Evidence-based recovery for read-only data agents"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "altair>=6.4,<7",
+    "fastapi>=0.115,<1",
+    "httpx>=0.28,<1",
+    "langchain-groq>=1,<2",
+    "langgraph>=1,<2",
+    "openpyxl>=3.1,<4",
+    "pandas>=2.3,<3",
+    "psycopg[binary]>=3.2,<4",
+    "pydantic>=2.10,<3",
+    "python-dotenv>=1,<2",
+    "streamlit>=1.68,<2",
+    "uvicorn>=0.34,<1",
+]
+
+[project.optional-dependencies]
+# Preserve existing --extra demo launch commands.
+demo = []
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "ruff>=0.11,<1"]
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

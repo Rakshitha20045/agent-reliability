@@ -1,0 +1,24 @@
+{
+  "cohort": "local-live-development",
+  "family": "local",
+  "mode": "live",
+  "target_scenarios": 12,
+  "observed_scenarios": 12,
+  "terminal_arms": 48,
+  "sources": [
+    {
+      "artifact": "project/results/runs/groq-smoke.jsonl",
+      "sha256": "0c9c2720cfb436ce0fb1cbae679a50875544ad77410639e7ab18399cf0e65a99"
+    }
+  ],
+  "configuration": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "revision": "d05018837131e844b5b65417ceb359430708778c",
+      "snapshot_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+      "split": "smoke",
+      "case_manifest_sha256": "7c6752796a61b27f34df57a0ab258b32af9e6bd74c4c782190b10005550419ba"
+    }
+  ],
+  "scope": "Live retail. Model events represent trace-level events, not complete provider request accounting. Latency is end-to-end."
+}

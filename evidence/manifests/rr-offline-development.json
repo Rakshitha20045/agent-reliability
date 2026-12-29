@@ -1,0 +1,25 @@
+{
+  "cohort": "rr-offline-development",
+  "family": "retryrealistic",
+  "mode": "deterministic_or_label_reference",
+  "target_scenarios": 5,
+  "observed_scenarios": 5,
+  "terminal_arms": 5,
+  "sources": [
+    {
+      "artifact": "audit/phase1-deterministic/rr-dev.jsonl",
+      "sha256": "6f9f2001b5a607a3ffc3f1daefc220027eb6f665ca64319c1ab1eb1b4d8437cf"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "protocol": "a361411999ef218686c101a300b0efe6739f08d473c791515b9ced58bd3cad58",
+      "split": "dev",
+      "model": "none; native fault and adapter checks",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    }
+  ],
+  "scope": "Separate development, calibration or deterministic offline adapter check. No additional main live observations."
+}

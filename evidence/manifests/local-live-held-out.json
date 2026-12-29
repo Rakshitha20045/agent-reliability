@@ -1,0 +1,24 @@
+{
+  "cohort": "local-live-held-out",
+  "family": "local",
+  "mode": "live",
+  "target_scenarios": 11,
+  "observed_scenarios": 11,
+  "terminal_arms": 44,
+  "sources": [
+    {
+      "artifact": "project/results/runs/groq-heldout-panel.jsonl",
+      "sha256": "5a02b9bd45b820780ad0e2b65a7cce0ce804ac1988111fbb91e71b2cf6aefebe"
+    }
+  ],
+  "configuration": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "revision": "d05018837131e844b5b65417ceb359430708778c",
+      "snapshot_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+      "split": "heldout",
+      "case_manifest_sha256": "7c6752796a61b27f34df57a0ab258b32af9e6bd74c4c782190b10005550419ba"
+    }
+  ],
+  "scope": "Live retail. Model events represent trace-level events, not complete provider request accounting. Latency is end-to-end."
+}

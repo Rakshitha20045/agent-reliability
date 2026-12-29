@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 738" width="680" height="738" role="img" aria-labelledby="title desc">
+<title id="title">Resource Efficiency</title><desc id="desc">Historical Monitor vs enhanced RetryRealistic, and fresh native vs framework for ToolMisuseBench. Includes values, latency samples and trade-offs.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#000000" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="680" height="738" fill="#FFFFFF" stroke="none"/>
+<text x="26" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#000000" text-anchor="start">Resource Efficiency</text>
+<text x="26" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#000000" text-anchor="start">Reduction vs baseline · positive values mean lower use</text>
+<text x="26" y="103" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="start">API requests</text>
+<text x="26" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">RetryRealistic</text>
+<rect x="162" y="116" width="169.69322709163345" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="116" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">76.1%   ·   251 → 60</text>
+<text x="26" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">ToolMisuseBench</text>
+<rect x="162" y="146" width="107.09868421052632" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="146" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">48.0%   ·   152 → 79</text>
+<text x="26" y="209" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="start">Reported tokens</text>
+<text x="26" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">RetryRealistic</text>
+<rect x="162" y="222" width="192.23896098726112" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="222" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">86.2%   ·   251,200 → 34,651</text>
+<text x="26" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">ToolMisuseBench</text>
+<rect x="162" y="252" width="124.95771523883882" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="252" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">56.0%   ·   56,356 → 24,777</text>
+<text x="26" y="315" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="start">Median active latency</text>
+<text x="26" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">RetryRealistic</text>
+<rect x="162" y="328" width="174.98588126214304" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="328" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">78.5%   ·   3.408 s → 0.734 s</text>
+<text x="26" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">ToolMisuseBench</text>
+<rect x="162" y="358" width="100.81595554841246" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="358" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">45.2%   ·   1.048 s → 0.574 s</text>
+<text x="26" y="421" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="start">Median paced latency</text>
+<text x="26" y="446" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">RetryRealistic</text>
+<rect x="162" y="434" width="181.0306700750687" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="434" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="446" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">81.2%   ·   32.713 s → 6.157 s</text>
+<text x="26" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">ToolMisuseBench</text>
+<rect x="162" y="464" width="111.05900739651952" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="464" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">49.8%   ·   12.377 s → 6.213 s</text>
+<text x="26" y="527" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="start">Estimated cost</text>
+<text x="26" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">RetryRealistic</text>
+<rect x="162" y="540" width="186.90314915825405" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="540" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">83.8%   ·   $0.104074 → $0.016846</text>
+<text x="26" y="582" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">ToolMisuseBench</text>
+<rect x="162" y="570" width="126.60991755629784" height="13" fill="#2563EB" stroke="none"/>
+<rect x="162" y="570" width="1" height="13" fill="#000000" stroke="none"/>
+<text x="642" y="582" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">56.8%   ·   $0.023939 → $0.010347</text>
+<rect x="162" y="605" width="223" height="1" fill="#000000" stroke="none"/>
+<rect x="162.0" y="605" width="1" height="4" fill="#000000" stroke="none"/>
+<text x="162.0" y="623" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">0%</text>
+<rect x="217.75" y="605" width="1" height="4" fill="#000000" stroke="none"/>
+<text x="217.75" y="623" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">25%</text>
+<rect x="273.5" y="605" width="1" height="4" fill="#000000" stroke="none"/>
+<text x="273.5" y="623" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">50%</text>
+<rect x="329.25" y="605" width="1" height="4" fill="#000000" stroke="none"/>
+<text x="329.25" y="623" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">75%</text>
+<rect x="385.0" y="605" width="1" height="4" fill="#000000" stroke="none"/>
+<text x="385.0" y="623" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="middle">100%</text>
+<text x="26" y="655" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#000000" text-anchor="start">RetryRealistic · 60 adapted pairs · archived Monitor baseline.</text>
+<text x="26" y="678" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#000000" text-anchor="start">ToolMisuseBench · 79 fresh pairs · latency on 77 native / 79 enhanced arms.</text>
+<text x="26" y="701" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#000000" text-anchor="start">Costs are estimated. RetryRealistic local tool dispatches: 125 → 180.</text>
+</svg>

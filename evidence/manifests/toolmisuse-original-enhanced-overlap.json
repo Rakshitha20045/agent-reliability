@@ -1,0 +1,24 @@
+{
+  "cohort": "toolmisuse-original-enhanced-overlap",
+  "family": "toolmisusebench",
+  "mode": "live",
+  "target_scenarios": null,
+  "observed_scenarios": 23,
+  "terminal_arms": 46,
+  "sources": [
+    {
+      "artifact": "audit/toolmisuse-enhanced-live/toolmisuse-enhanced.jsonl",
+      "sha256": "6021030c4762a70be47473418032f9bd18253cdcfe8c3c1d58f5c7fc9c01201d"
+    },
+    {
+      "artifact": "audit/toolmisuse-public-live-batch1/toolmisuse-main-batch1.jsonl",
+      "sha256": "ba0ede93cd6a0b6e5fabc681a0bffa6a1225e3dd05edf9f335afe2850bc0678a"
+    },
+    {
+      "artifact": "audit/toolmisuse-public-live-batch2/toolmisuse-main-batch2.jsonl",
+      "sha256": "5a8e6f8a3f4675ce8662a5a59ccfea0381be58126206368a676bb213996ec0f4"
+    }
+  ],
+  "configuration": null,
+  "scope": "Same compatible keys, reference comparison; no additional fresh executions. Historical pilot excluded."
+}

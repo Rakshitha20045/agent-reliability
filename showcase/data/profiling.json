@@ -1,0 +1,14 @@
+{
+  "environment": "Offline host: Ryzen 7 5700U, 8 cores and 16 logical processors, 13.85 GiB visible RAM, Windows 11, CPython 3.13.14.",
+  "live_sample": {
+    "cpu_seconds": 5.30,
+    "peak_working_set_mib": 117.75,
+    "fresh_arms": 33,
+    "matched_pairs": 14
+  },
+  "workloads": [
+    {"title":"SQL count · connection diagnostic","settings":["Fresh connection","Already-open connection"],"unit":"Mean latency (ms)","values":[53,3.51],"note":"Same 675-row scope. The diagnostic isolated connection setup from the count. It does not measure a shipped connection-reuse optimization."},
+    {"title":"Full retrieval · client concurrency","settings":["SQL · 1 thread","SQL · 8 threads","REST · 1 thread","REST · 8 threads"],"unit":"Requests per second","values":[13.6,49.8,8.5,17.3],"note":"Each setting used one warm batch of 48 requests for the same 675-row scope. Results describe this host and workload."},
+    {"title":"Fingerprinting · client concurrency","settings":["1 thread","8 threads"],"unit":"Approximate fingerprints per second","values":[8,8],"note":"In-memory fingerprints over 5,000 records. Threading did not materially increase throughput in the measured Python process."}
+  ]
+}

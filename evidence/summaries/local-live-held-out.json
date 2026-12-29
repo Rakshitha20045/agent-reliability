@@ -1,0 +1,3081 @@
+{
+  "coverage": {
+    "observed_scenarios": 11,
+    "target_scenarios": 11,
+    "pending_scenarios": 0
+  },
+  "arms": {
+    "B1": {
+      "terminal_arms": 11,
+      "provenance": {
+        "fresh_live": 11
+      },
+      "accuracy": {
+        "numerator": 4,
+        "denominator": 11,
+        "value": 0.36363636363636365
+      },
+      "detection_recall": {
+        "numerator": 4,
+        "denominator": 7,
+        "value": 0.5714285714285714
+      },
+      "detection_precision": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1.0
+      },
+      "own_exposure_recovery": {
+        "numerator": 0,
+        "denominator": 7,
+        "value": 0.0
+      },
+      "clean_false_positive_rate": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      },
+      "incorrect_completion_rate": {
+        "numerator": 3,
+        "denominator": 11,
+        "value": 0.2727272727272727
+      },
+      "known_budget_stop_rate": null,
+      "estimated_usage": {
+        "api_requests": null,
+        "input_tokens": {
+          "value": 4133,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "output_tokens": {
+          "value": 2543,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "total_tokens": {
+          "value": 6676,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "estimated_usd": {
+          "value": 0.00316942,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        }
+      },
+      "terminal_measurements": {
+        "tool_calls": {
+          "sum": {
+            "value": 11,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 1,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "evidence_calls": {
+          "sum": {
+            "value": 0,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 0,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "attempted_tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "model_events": {
+          "sum": {
+            "value": 18,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 1.6363636363636365,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        }
+      },
+      "latency": {
+        "latency_ms": {
+          "mean": {
+            "value": 3474.5712181809886,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "median": {
+            "value": 4101.784400001634,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "p95_linear": {
+            "value": 4648.798999995051,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "paced_latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        }
+      },
+      "status_counts": {
+        "executed": 11
+      }
+    },
+    "B2": {
+      "terminal_arms": 11,
+      "provenance": {
+        "fresh_live": 11
+      },
+      "accuracy": {
+        "numerator": 8,
+        "denominator": 11,
+        "value": 0.7272727272727273
+      },
+      "detection_recall": {
+        "numerator": 4,
+        "denominator": 7,
+        "value": 0.5714285714285714
+      },
+      "detection_precision": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1.0
+      },
+      "own_exposure_recovery": {
+        "numerator": 4,
+        "denominator": 7,
+        "value": 0.5714285714285714
+      },
+      "clean_false_positive_rate": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      },
+      "incorrect_completion_rate": {
+        "numerator": 3,
+        "denominator": 11,
+        "value": 0.2727272727272727
+      },
+      "known_budget_stop_rate": null,
+      "estimated_usage": {
+        "api_requests": null,
+        "input_tokens": {
+          "value": 5064,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "output_tokens": {
+          "value": 3361,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "total_tokens": {
+          "value": 8425,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "estimated_usd": {
+          "value": 0.00405743,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        }
+      },
+      "terminal_measurements": {
+        "tool_calls": {
+          "sum": {
+            "value": 15,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 1.3636363636363635,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "evidence_calls": {
+          "sum": {
+            "value": 0,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 0,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "attempted_tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "model_events": {
+          "sum": {
+            "value": 22,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 2,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        }
+      },
+      "latency": {
+        "latency_ms": {
+          "mean": {
+            "value": 4388.07189999815,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "median": {
+            "value": 4390.757500004838,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "p95_linear": {
+            "value": 4832.775199996831,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "paced_latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        }
+      },
+      "status_counts": {
+        "executed": 11
+      }
+    },
+    "B4": {
+      "terminal_arms": 11,
+      "provenance": {
+        "fresh_live": 11
+      },
+      "accuracy": {
+        "numerator": 11,
+        "denominator": 11,
+        "value": 1.0
+      },
+      "detection_recall": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "detection_precision": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "own_exposure_recovery": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "clean_false_positive_rate": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      },
+      "incorrect_completion_rate": {
+        "numerator": 0,
+        "denominator": 11,
+        "value": 0.0
+      },
+      "known_budget_stop_rate": null,
+      "estimated_usage": {
+        "api_requests": null,
+        "input_tokens": {
+          "value": 5353,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "output_tokens": {
+          "value": 3445,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "total_tokens": {
+          "value": 8798,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "estimated_usd": {
+          "value": 0.0042124400000000005,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        }
+      },
+      "terminal_measurements": {
+        "tool_calls": {
+          "sum": {
+            "value": 40,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 3.6363636363636362,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "evidence_calls": {
+          "sum": {
+            "value": 22,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 2,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "attempted_tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "model_events": {
+          "sum": {
+            "value": 22,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 2,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        }
+      },
+      "latency": {
+        "latency_ms": {
+          "mean": {
+            "value": 4496.203600000378,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "median": {
+            "value": 4486.076799992588,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "p95_linear": {
+            "value": 4795.960050003487,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "paced_latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        }
+      },
+      "status_counts": {
+        "executed": 11
+      }
+    },
+    "B5": {
+      "terminal_arms": 11,
+      "provenance": {
+        "fresh_live": 11
+      },
+      "accuracy": {
+        "numerator": 11,
+        "denominator": 11,
+        "value": 1.0
+      },
+      "detection_recall": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "detection_precision": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "own_exposure_recovery": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "clean_false_positive_rate": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      },
+      "incorrect_completion_rate": {
+        "numerator": 0,
+        "denominator": 11,
+        "value": 0.0
+      },
+      "known_budget_stop_rate": null,
+      "estimated_usage": {
+        "api_requests": null,
+        "input_tokens": {
+          "value": 5099,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "output_tokens": {
+          "value": 3535,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "total_tokens": {
+          "value": 8634,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        },
+        "estimated_usd": {
+          "value": 0.00419252,
+          "observed_arms": 11,
+          "eligible_arms": 11
+        }
+      },
+      "terminal_measurements": {
+        "tool_calls": {
+          "sum": {
+            "value": 34,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 3.090909090909091,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "evidence_calls": {
+          "sum": {
+            "value": 16,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 1.4545454545454546,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "attempted_tool_calls": {
+          "sum": null,
+          "mean": null
+        },
+        "model_events": {
+          "sum": {
+            "value": 22,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "mean": {
+            "value": 2,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        }
+      },
+      "latency": {
+        "latency_ms": {
+          "mean": {
+            "value": 4457.364554546075,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "median": {
+            "value": 4485.48010000377,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "p95_linear": {
+            "value": 4874.813149996044,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "paced_latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95_linear": null
+        }
+      },
+      "status_counts": {
+        "executed": 11
+      }
+    }
+  },
+  "by_condition": {
+    "clean": {
+      "B1": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1847,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 1294,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 3141,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.0015282499999999999,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 4,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 1,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4421.59722499855,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 4552.500349993352,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 4652.559049997217,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      },
+      "B2": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1847,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 1288,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 3135,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.00152399,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 4,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 1,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4442.700074996537,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 4465.788199995586,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 4684.712269999,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      },
+      "B4": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1847,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 1211,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 3058,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.00146932,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 12,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 3,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4457.760874996893,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 4464.536699997552,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 4682.268750004005,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      },
+      "B5": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_recall": null,
+        "detection_precision": null,
+        "own_exposure_recovery": null,
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1847,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 1288,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 3135,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.00152399,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 9,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2.25,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 5,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 1.25,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4476.237850005418,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 4378.251000009186,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 4873.82067999788,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      }
+    },
+    "false_empty": {
+      "B1": {
+        "terminal_arms": 3,
+        "provenance": {
+          "fresh_live": 3
+        },
+        "accuracy": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1370,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "output_tokens": {
+            "value": 824,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "total_tokens": {
+            "value": 2194,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "estimated_usd": {
+            "value": 0.00103714,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 3,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 1,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 6,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4206.72023333221,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "median": {
+              "value": 4105.473899995559,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "p95_linear": {
+              "value": 4382.159549999051,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 3
+        }
+      },
+      "B2": {
+        "terminal_arms": 3,
+        "provenance": {
+          "fresh_live": 3
+        },
+        "accuracy": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "detection_recall": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "detection_precision": null,
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1370,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "output_tokens": {
+            "value": 785,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "total_tokens": {
+            "value": 2155,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "estimated_usd": {
+            "value": 0.0010094499999999998,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 3,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 1,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 6,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4448.759733330614,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "median": {
+              "value": 4397.240799997235,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "p95_linear": {
+              "value": 4903.906599993934,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 3
+        }
+      },
+      "B4": {
+        "terminal_arms": 3,
+        "provenance": {
+          "fresh_live": 3
+        },
+        "accuracy": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1405,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "output_tokens": {
+            "value": 1023,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "total_tokens": {
+            "value": 2428,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "estimated_usd": {
+            "value": 0.00118998,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 12,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 4,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 6,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 6,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4673.695266663951,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "median": {
+              "value": 4644.140799995512,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "p95_linear": {
+              "value": 4866.195460002928,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 3
+        }
+      },
+      "B5": {
+        "terminal_arms": 3,
+        "provenance": {
+          "fresh_live": 3
+        },
+        "accuracy": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1405,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "output_tokens": {
+            "value": 1023,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "total_tokens": {
+            "value": 2428,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          },
+          "estimated_usd": {
+            "value": 0.00118998,
+            "observed_arms": 3,
+            "eligible_arms": 3
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 12,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 4,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 6,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 6,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4391.651399996287,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "median": {
+              "value": 4485.48010000377,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            },
+            "p95_linear": {
+              "value": 4781.223429997044,
+              "observed_arms": 3,
+              "eligible_arms": 3
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 3
+        }
+      }
+    },
+    "timeout": {
+      "B1": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "detection_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 916,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 425,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 1341,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.00060403,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 4,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 1,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 4,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 1,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 1978.4334500000114,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 1939.2747499950929,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 2253.4170099985204,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      },
+      "B2": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1847,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 1288,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 3135,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.00152399,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4287.927850000415,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 4305.697800002235,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 4658.159085000807,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      },
+      "B4": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 2101,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 1211,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 3312,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.0015531400000000002,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 16,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 4,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4401.527575006185,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 4397.370650003722,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 4543.385810009204,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      },
+      "B5": {
+        "terminal_arms": 4,
+        "provenance": {
+          "fresh_live": 4
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": null,
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 1847,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "output_tokens": {
+            "value": 1224,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "total_tokens": {
+            "value": 3071,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          },
+          "estimated_usd": {
+            "value": 0.00147855,
+            "observed_arms": 4,
+            "eligible_arms": 4
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 13,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 3.25,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 5,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 1.25,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 8,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4487.776124999073,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "median": {
+              "value": 4520.007649996842,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            },
+            "p95_linear": {
+              "value": 4631.366360004904,
+              "observed_arms": 4,
+              "eligible_arms": 4
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 4
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "baseline": "B1",
+      "framework": "B5",
+      "paired_scenarios": 11,
+      "matched_faults": 7,
+      "matched_recovery": {
+        "baseline": {
+          "numerator": 0,
+          "denominator": 7,
+          "value": 0.0
+        },
+        "framework": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "change": {
+          "absolute": 1.0,
+          "percentage_points": 100.0,
+          "relative_percent": null
+        }
+      },
+      "baseline_metrics": {
+        "terminal_arms": 11,
+        "provenance": {
+          "fresh_live": 11
+        },
+        "accuracy": {
+          "numerator": 4,
+          "denominator": 11,
+          "value": 0.36363636363636365
+        },
+        "detection_recall": {
+          "numerator": 4,
+          "denominator": 7,
+          "value": 0.5714285714285714
+        },
+        "detection_precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 0,
+          "denominator": 7,
+          "value": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 3,
+          "denominator": 11,
+          "value": 0.2727272727272727
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 4133,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "output_tokens": {
+            "value": 2543,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "total_tokens": {
+            "value": 6676,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "estimated_usd": {
+            "value": 0.00316942,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 11,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 1,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 18,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 1.6363636363636365,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 3474.5712181809886,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "median": {
+              "value": 4101.784400001634,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "p95_linear": {
+              "value": 4648.798999995051,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 11
+        }
+      },
+      "framework_metrics": {
+        "terminal_arms": 11,
+        "provenance": {
+          "fresh_live": 11
+        },
+        "accuracy": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 5099,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "output_tokens": {
+            "value": 3535,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "total_tokens": {
+            "value": 8634,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "estimated_usd": {
+            "value": 0.00419252,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 34,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 3.090909090909091,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 16,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 1.4545454545454546,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 22,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4457.364554546075,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "median": {
+              "value": 4485.48010000377,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "p95_linear": {
+              "value": 4874.813149996044,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 11
+        }
+      },
+      "rates_change": {
+        "accuracy": {
+          "absolute": 0.6363636363636364,
+          "percentage_points": 63.63636363636363,
+          "relative_percent": 175.0
+        },
+        "detection_recall": {
+          "absolute": 0.4285714285714286,
+          "percentage_points": 42.85714285714286,
+          "relative_percent": 75.00000000000001
+        },
+        "detection_precision": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "own_exposure_recovery": {
+          "absolute": 1.0,
+          "percentage_points": 100.0,
+          "relative_percent": null
+        },
+        "clean_false_positive_rate": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": null
+        },
+        "incorrect_completion_rate": {
+          "absolute": -0.2727272727272727,
+          "percentage_points": -27.27272727272727,
+          "relative_percent": -100.0
+        }
+      },
+      "usage_change": {
+        "api_requests": null,
+        "input_tokens": {
+          "absolute": 966,
+          "percentage_points": null,
+          "relative_percent": 23.37285264940721
+        },
+        "output_tokens": {
+          "absolute": 992,
+          "percentage_points": null,
+          "relative_percent": 39.00904443570586
+        },
+        "total_tokens": {
+          "absolute": 1958,
+          "percentage_points": null,
+          "relative_percent": 29.32893948472139
+        },
+        "estimated_usd": {
+          "absolute": 0.0010230999999999999,
+          "percentage_points": null,
+          "relative_percent": 32.280354134194894
+        }
+      },
+      "latency_median_change": {
+        "latency_ms": {
+          "absolute": 383.6957000021357,
+          "percentage_points": null,
+          "relative_percent": 9.354360507148616
+        },
+        "paced_latency_ms": null
+      },
+      "mean_call_change": {
+        "tool_calls": {
+          "absolute": 2.090909090909091,
+          "percentage_points": null,
+          "relative_percent": 209.0909090909091
+        },
+        "evidence_calls": {
+          "absolute": 1.4545454545454546,
+          "percentage_points": null,
+          "relative_percent": null
+        },
+        "attempted_tool_calls": null,
+        "model_events": {
+          "absolute": 0.36363636363636354,
+          "percentage_points": null,
+          "relative_percent": 22.222222222222214
+        }
+      }
+    },
+    {
+      "baseline": "B2",
+      "framework": "B5",
+      "paired_scenarios": 11,
+      "matched_faults": 7,
+      "matched_recovery": {
+        "baseline": {
+          "numerator": 4,
+          "denominator": 7,
+          "value": 0.5714285714285714
+        },
+        "framework": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "change": {
+          "absolute": 0.4285714285714286,
+          "percentage_points": 42.85714285714286,
+          "relative_percent": 75.00000000000001
+        }
+      },
+      "baseline_metrics": {
+        "terminal_arms": 11,
+        "provenance": {
+          "fresh_live": 11
+        },
+        "accuracy": {
+          "numerator": 8,
+          "denominator": 11,
+          "value": 0.7272727272727273
+        },
+        "detection_recall": {
+          "numerator": 4,
+          "denominator": 7,
+          "value": 0.5714285714285714
+        },
+        "detection_precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 4,
+          "denominator": 7,
+          "value": 0.5714285714285714
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 3,
+          "denominator": 11,
+          "value": 0.2727272727272727
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 5064,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "output_tokens": {
+            "value": 3361,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "total_tokens": {
+            "value": 8425,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "estimated_usd": {
+            "value": 0.00405743,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 15,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 1.3636363636363635,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 0,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 0,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 22,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4388.07189999815,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "median": {
+              "value": 4390.757500004838,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "p95_linear": {
+              "value": 4832.775199996831,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 11
+        }
+      },
+      "framework_metrics": {
+        "terminal_arms": 11,
+        "provenance": {
+          "fresh_live": 11
+        },
+        "accuracy": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 5099,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "output_tokens": {
+            "value": 3535,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "total_tokens": {
+            "value": 8634,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "estimated_usd": {
+            "value": 0.00419252,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 34,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 3.090909090909091,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 16,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 1.4545454545454546,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 22,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4457.364554546075,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "median": {
+              "value": 4485.48010000377,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "p95_linear": {
+              "value": 4874.813149996044,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 11
+        }
+      },
+      "rates_change": {
+        "accuracy": {
+          "absolute": 0.2727272727272727,
+          "percentage_points": 27.27272727272727,
+          "relative_percent": 37.49999999999999
+        },
+        "detection_recall": {
+          "absolute": 0.4285714285714286,
+          "percentage_points": 42.85714285714286,
+          "relative_percent": 75.00000000000001
+        },
+        "detection_precision": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "own_exposure_recovery": {
+          "absolute": 0.4285714285714286,
+          "percentage_points": 42.85714285714286,
+          "relative_percent": 75.00000000000001
+        },
+        "clean_false_positive_rate": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": null
+        },
+        "incorrect_completion_rate": {
+          "absolute": -0.2727272727272727,
+          "percentage_points": -27.27272727272727,
+          "relative_percent": -100.0
+        }
+      },
+      "usage_change": {
+        "api_requests": null,
+        "input_tokens": {
+          "absolute": 35,
+          "percentage_points": null,
+          "relative_percent": 0.6911532385466035
+        },
+        "output_tokens": {
+          "absolute": 174,
+          "percentage_points": null,
+          "relative_percent": 5.177030645641178
+        },
+        "total_tokens": {
+          "absolute": 209,
+          "percentage_points": null,
+          "relative_percent": 2.4807121661721068
+        },
+        "estimated_usd": {
+          "absolute": 0.00013509000000000004,
+          "percentage_points": null,
+          "relative_percent": 3.3294474581200424
+        }
+      },
+      "latency_median_change": {
+        "latency_ms": {
+          "absolute": 94.7225999989314,
+          "percentage_points": null,
+          "relative_percent": 2.157317957068388
+        },
+        "paced_latency_ms": null
+      },
+      "mean_call_change": {
+        "tool_calls": {
+          "absolute": 1.7272727272727273,
+          "percentage_points": null,
+          "relative_percent": 126.66666666666669
+        },
+        "evidence_calls": {
+          "absolute": 1.4545454545454546,
+          "percentage_points": null,
+          "relative_percent": null
+        },
+        "attempted_tool_calls": null,
+        "model_events": {
+          "absolute": 0,
+          "percentage_points": null,
+          "relative_percent": 0.0
+        }
+      }
+    },
+    {
+      "baseline": "B4",
+      "framework": "B5",
+      "paired_scenarios": 11,
+      "matched_faults": 7,
+      "matched_recovery": {
+        "baseline": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "framework": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "change": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        }
+      },
+      "baseline_metrics": {
+        "terminal_arms": 11,
+        "provenance": {
+          "fresh_live": 11
+        },
+        "accuracy": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 5353,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "output_tokens": {
+            "value": 3445,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "total_tokens": {
+            "value": 8798,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "estimated_usd": {
+            "value": 0.0042124400000000005,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 40,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 3.6363636363636362,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 22,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 22,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4496.203600000378,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "median": {
+              "value": 4486.076799992588,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "p95_linear": {
+              "value": 4795.960050003487,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 11
+        }
+      },
+      "framework_metrics": {
+        "terminal_arms": 11,
+        "provenance": {
+          "fresh_live": 11
+        },
+        "accuracy": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "detection_recall": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "detection_precision": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "own_exposure_recovery": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "incorrect_completion_rate": {
+          "numerator": 0,
+          "denominator": 11,
+          "value": 0.0
+        },
+        "known_budget_stop_rate": null,
+        "estimated_usage": {
+          "api_requests": null,
+          "input_tokens": {
+            "value": 5099,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "output_tokens": {
+            "value": 3535,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "total_tokens": {
+            "value": 8634,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          },
+          "estimated_usd": {
+            "value": 0.00419252,
+            "observed_arms": 11,
+            "eligible_arms": 11
+          }
+        },
+        "terminal_measurements": {
+          "tool_calls": {
+            "sum": {
+              "value": 34,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 3.090909090909091,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "evidence_calls": {
+            "sum": {
+              "value": 16,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 1.4545454545454546,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "attempted_tool_calls": {
+            "sum": null,
+            "mean": null
+          },
+          "model_events": {
+            "sum": {
+              "value": 22,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "mean": {
+              "value": 2,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          }
+        },
+        "latency": {
+          "latency_ms": {
+            "mean": {
+              "value": 4457.364554546075,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "median": {
+              "value": 4485.48010000377,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            },
+            "p95_linear": {
+              "value": 4874.813149996044,
+              "observed_arms": 11,
+              "eligible_arms": 11
+            }
+          },
+          "paced_latency_ms": {
+            "mean": null,
+            "median": null,
+            "p95_linear": null
+          }
+        },
+        "status_counts": {
+          "executed": 11
+        }
+      },
+      "rates_change": {
+        "accuracy": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "detection_recall": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "detection_precision": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "own_exposure_recovery": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": 0.0
+        },
+        "clean_false_positive_rate": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": null
+        },
+        "incorrect_completion_rate": {
+          "absolute": 0.0,
+          "percentage_points": 0.0,
+          "relative_percent": null
+        }
+      },
+      "usage_change": {
+        "api_requests": null,
+        "input_tokens": {
+          "absolute": -254,
+          "percentage_points": null,
+          "relative_percent": -4.74500280216701
+        },
+        "output_tokens": {
+          "absolute": 90,
+          "percentage_points": null,
+          "relative_percent": 2.6124818577648767
+        },
+        "total_tokens": {
+          "absolute": -164,
+          "percentage_points": null,
+          "relative_percent": -1.8640600136394636
+        },
+        "estimated_usd": {
+          "absolute": -1.9920000000000528e-05,
+          "percentage_points": null,
+          "relative_percent": -0.4728850737340004
+        }
+      },
+      "latency_median_change": {
+        "latency_ms": {
+          "absolute": -0.5966999888187274,
+          "percentage_points": null,
+          "relative_percent": -0.013301154113538877
+        },
+        "paced_latency_ms": null
+      },
+      "mean_call_change": {
+        "tool_calls": {
+          "absolute": -0.5454545454545454,
+          "percentage_points": null,
+          "relative_percent": -15.0
+        },
+        "evidence_calls": {
+          "absolute": -0.5454545454545454,
+          "percentage_points": null,
+          "relative_percent": -27.27272727272727
+        },
+        "attempted_tool_calls": null,
+        "model_events": {
+          "absolute": 0,
+          "percentage_points": null,
+          "relative_percent": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "operation": "list",
+  "scope": {
+    "start": "2011-01-01",
+    "end": "2011-02-01",
+    "country": "France"
+  }
+}

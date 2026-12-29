@@ -1,0 +1,16 @@
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.coverage
+htmlcov/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.research/
+data/raw/
+results/runs/

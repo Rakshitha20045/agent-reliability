@@ -1,0 +1,783 @@
+{
+  "cohort": "rr-archived-main",
+  "family": "retryrealistic",
+  "mode": "live",
+  "target_scenarios": 60,
+  "observed_scenarios": 60,
+  "terminal_arms": 120,
+  "sources": [
+    {
+      "artifact": "audit/rr-main/seed-1.jsonl",
+      "sha256": "c871f59ed1317c6a3d98d03d845fc13fed992416506ef1b58431c0257e6d1cb6"
+    },
+    {
+      "artifact": "audit/rr-main/seed-2.jsonl",
+      "sha256": "6d208db2b5d4080e6d81039a4515d0ad5d0c52178584ad4988cd076442841050"
+    },
+    {
+      "artifact": "audit/rr-main/frozen-plan.json",
+      "sha256": "bf141d273ea4d6e84d7621d57f7fc4e9c82e43596afe0330b1c71137742526f9"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "split": "heldout",
+      "model": "openai/gpt-oss-120b",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    },
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "split": "heldout",
+      "model": "openai/gpt-oss-120b",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    },
+    {
+      "protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "conditions": [
+        "none",
+        "partial_success",
+        "timeout",
+        "malformed_output",
+        "db_locked"
+      ],
+      "seeds": [
+        1,
+        2
+      ],
+      "model": "openai/gpt-oss-120b",
+      "tokens": 14000,
+      "requests": 8,
+      "seconds": 150,
+      "tool_attempts": 5,
+      "grading": "same exact projected rows, raw model finals",
+      "schedule": [
+        {
+          "case": "task_16",
+          "fault": "none",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "none",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "none",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "none",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "none",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "none",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "none",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "none",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "none",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "none",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "none",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "none",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "partial_success",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "timeout",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "malformed_output",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "db_locked",
+          "seed": 1,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "none",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "none",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_16",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_16",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "none",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "none",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_20",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_20",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "none",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "none",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_23",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_23",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "none",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "none",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_26",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_26",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "none",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "none",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_29",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_29",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "none",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "none",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "partial_success",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "timeout",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "malformed_output",
+          "seed": 2,
+          "arm": "monitor"
+        },
+        {
+          "case": "task_30",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "framework"
+        },
+        {
+          "case": "task_30",
+          "fault": "db_locked",
+          "seed": 2,
+          "arm": "monitor"
+        }
+      ]
+    }
+  ],
+  "scope": "Archived adapted read-only SQL main, raw normalized final grading. Six source tasks. Excludes published upstream labels."
+}

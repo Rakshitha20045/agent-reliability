@@ -1,0 +1,647 @@
+[
+  {
+    "id": "retail_01",
+    "split": "smoke",
+    "intent": {
+      "operation": "count",
+      "scope": {
+        "start": "2010-12-01",
+        "end": "2011-01-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_10",
+      "false_empty",
+      "duplicate",
+      "timeout",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_02",
+    "split": "smoke",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2011-01-01",
+        "end": "2011-02-01",
+        "country": "France",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_30",
+      "false_empty",
+      "invalid_schema",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_03",
+    "split": "smoke",
+    "intent": {
+      "operation": "sales",
+      "scope": {
+        "start": "2011-03-01",
+        "end": "2011-04-01",
+        "country": "Germany",
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_50",
+      "false_empty",
+      "substitution",
+      "timeout",
+      "http_503"
+    ]
+  },
+  {
+    "id": "retail_04",
+    "split": "smoke",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2010-11-01",
+        "end": "2010-12-01",
+        "country": "United Kingdom",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_10",
+      "pagination",
+      "wrong_value",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_05",
+    "split": "smoke",
+    "intent": {
+      "operation": "quantity_by_country",
+      "scope": {
+        "start": "2011-02-01",
+        "end": "2011-03-01",
+        "country": null,
+        "stock_code": "85123A"
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_30",
+      "false_empty",
+      "duplicate",
+      "persistent",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_06",
+    "split": "smoke",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2020-01-01",
+        "end": "2020-02-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "timeout",
+      "persistent"
+    ]
+  },
+  {
+    "id": "retail_07",
+    "split": "heldout",
+    "intent": {
+      "operation": "count",
+      "scope": {
+        "start": "2009-12-01",
+        "end": "2010-01-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_30",
+      "false_empty",
+      "substitution",
+      "timeout",
+      "http_503"
+    ]
+  },
+  {
+    "id": "retail_08",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2010-02-01",
+        "end": "2010-03-01",
+        "country": "France",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_50",
+      "false_empty",
+      "wrong_value",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_09",
+    "split": "heldout",
+    "intent": {
+      "operation": "sales",
+      "scope": {
+        "start": "2010-03-01",
+        "end": "2010-04-01",
+        "country": "Germany",
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_10",
+      "false_empty",
+      "duplicate",
+      "timeout",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_10",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2010-04-01",
+        "end": "2010-05-01",
+        "country": "United Kingdom",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_30",
+      "pagination",
+      "invalid_schema",
+      "persistent",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_11",
+    "split": "heldout",
+    "intent": {
+      "operation": "quantity_by_country",
+      "scope": {
+        "start": "2010-05-01",
+        "end": "2010-06-01",
+        "country": null,
+        "stock_code": "85099B"
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_50",
+      "false_empty",
+      "substitution",
+      "timeout",
+      "http_503"
+    ]
+  },
+  {
+    "id": "retail_12",
+    "split": "heldout",
+    "intent": {
+      "operation": "count",
+      "scope": {
+        "start": "2020-02-01",
+        "end": "2020-03-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "timeout",
+      "persistent"
+    ]
+  },
+  {
+    "id": "retail_13",
+    "split": "heldout",
+    "intent": {
+      "operation": "count",
+      "scope": {
+        "start": "2010-06-01",
+        "end": "2010-07-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_50",
+      "false_empty",
+      "duplicate",
+      "timeout",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_14",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2010-07-01",
+        "end": "2010-08-01",
+        "country": "France",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_10",
+      "false_empty",
+      "invalid_schema",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_15",
+    "split": "heldout",
+    "intent": {
+      "operation": "sales",
+      "scope": {
+        "start": "2010-08-01",
+        "end": "2010-09-01",
+        "country": "United Kingdom",
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_30",
+      "false_empty",
+      "substitution",
+      "persistent",
+      "http_503"
+    ]
+  },
+  {
+    "id": "retail_16",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2010-09-01",
+        "end": "2010-10-01",
+        "country": "United Kingdom",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_50",
+      "pagination",
+      "wrong_value",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_17",
+    "split": "heldout",
+    "intent": {
+      "operation": "quantity_by_country",
+      "scope": {
+        "start": "2010-10-01",
+        "end": "2010-11-01",
+        "country": null,
+        "stock_code": "22423"
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_10",
+      "false_empty",
+      "duplicate",
+      "timeout",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_18",
+    "split": "heldout",
+    "intent": {
+      "operation": "sales",
+      "scope": {
+        "start": "2020-03-01",
+        "end": "2020-04-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "timeout",
+      "persistent"
+    ]
+  },
+  {
+    "id": "retail_19",
+    "split": "heldout",
+    "intent": {
+      "operation": "count",
+      "scope": {
+        "start": "2011-02-01",
+        "end": "2011-03-01",
+        "country": "United Kingdom",
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_10",
+      "false_empty",
+      "substitution",
+      "timeout",
+      "http_503"
+    ]
+  },
+  {
+    "id": "retail_20",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2011-03-01",
+        "end": "2011-04-01",
+        "country": "Germany",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_30",
+      "false_empty",
+      "wrong_value",
+      "persistent",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_21",
+    "split": "heldout",
+    "intent": {
+      "operation": "sales",
+      "scope": {
+        "start": "2011-04-01",
+        "end": "2011-05-01",
+        "country": "France",
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_50",
+      "false_empty",
+      "duplicate",
+      "timeout",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_22",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2011-05-01",
+        "end": "2011-06-01",
+        "country": "United Kingdom",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_10",
+      "pagination",
+      "invalid_schema",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_23",
+    "split": "heldout",
+    "intent": {
+      "operation": "quantity_by_country",
+      "scope": {
+        "start": "2011-06-01",
+        "end": "2011-07-01",
+        "country": null,
+        "stock_code": "85123A"
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_30",
+      "false_empty",
+      "substitution",
+      "timeout",
+      "http_503"
+    ]
+  },
+  {
+    "id": "retail_24",
+    "split": "heldout",
+    "intent": {
+      "operation": "quantity_by_country",
+      "scope": {
+        "start": "2020-04-01",
+        "end": "2020-05-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "timeout",
+      "persistent"
+    ]
+  },
+  {
+    "id": "retail_25",
+    "split": "heldout",
+    "intent": {
+      "operation": "count",
+      "scope": {
+        "start": "2011-07-01",
+        "end": "2011-08-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_30",
+      "false_empty",
+      "duplicate",
+      "persistent",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_26",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2011-08-01",
+        "end": "2011-09-01",
+        "country": "France",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_50",
+      "false_empty",
+      "invalid_schema",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_27",
+    "split": "heldout",
+    "intent": {
+      "operation": "sales",
+      "scope": {
+        "start": "2011-09-01",
+        "end": "2011-10-01",
+        "country": "Germany",
+        "stock_code": null
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_10",
+      "false_empty",
+      "substitution",
+      "timeout",
+      "http_503"
+    ]
+  },
+  {
+    "id": "retail_28",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2011-10-01",
+        "end": "2011-11-01",
+        "country": "United Kingdom",
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "omit_30",
+      "pagination",
+      "wrong_value",
+      "timeout",
+      "sql_failure"
+    ]
+  },
+  {
+    "id": "retail_29",
+    "split": "heldout",
+    "intent": {
+      "operation": "quantity_by_country",
+      "scope": {
+        "start": "2011-11-01",
+        "end": "2011-12-01",
+        "country": null,
+        "stock_code": "85099B"
+      }
+    },
+    "primary": "rest",
+    "faults": [
+      "clean",
+      "omit_50",
+      "false_empty",
+      "duplicate",
+      "timeout",
+      "http_429"
+    ]
+  },
+  {
+    "id": "retail_30",
+    "split": "heldout",
+    "intent": {
+      "operation": "list",
+      "scope": {
+        "start": "2020-05-01",
+        "end": "2020-06-01",
+        "country": null,
+        "stock_code": null
+      }
+    },
+    "primary": "sql",
+    "faults": [
+      "clean",
+      "timeout",
+      "persistent"
+    ]
+  }
+]

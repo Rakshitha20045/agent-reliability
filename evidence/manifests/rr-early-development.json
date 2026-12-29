@@ -1,0 +1,24 @@
+{
+  "cohort": "rr-early-development",
+  "family": "retryrealistic",
+  "mode": "live",
+  "target_scenarios": null,
+  "observed_scenarios": 3,
+  "terminal_arms": 6,
+  "sources": [
+    {
+      "artifact": "project/results/runs/retryrealistic-groq-dev-v1.jsonl",
+      "sha256": "2497a12fb17094690572c2f6f5ff6ab4f057ebbac0427241632e16828e3577e2"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "split": "dev",
+      "model": "openai/gpt-oss-120b",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    }
+  ],
+  "scope": "Early separate feasibility protocol. Saved terminal outcomes as recorded. Do not pool with main or infer protocol-valid exclusions from this export."
+}

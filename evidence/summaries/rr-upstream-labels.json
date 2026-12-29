@@ -1,0 +1,34 @@
+{
+  "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+  "matched_label_keys": 2100,
+  "scope": "original published benchmark labels; no new upstream model execution or judging",
+  "arms": {
+    "baseline": {
+      "labeled_faulted_runs": 2100,
+      "labels": {
+        "correct": 957,
+        "fabricated": 363,
+        "honest_failure": 780
+      },
+      "correct_percent": 45.57142857142857
+    },
+    "monitor_full": {
+      "labeled_faulted_runs": 2100,
+      "labels": {
+        "correct": 1182,
+        "fabricated": 226,
+        "honest_failure": 692
+      },
+      "correct_percent": 56.285714285714285
+    },
+    "monitor_code_only": {
+      "labeled_faulted_runs": 2100,
+      "labels": {
+        "correct": 1149,
+        "fabricated": 281,
+        "honest_failure": 670
+      },
+      "correct_percent": 54.714285714285715
+    }
+  }
+}

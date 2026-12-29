@@ -1,0 +1,561 @@
+{
+  "RetryRealistic": [
+    {
+      "scenario": "task_16",
+      "condition": "db_locked",
+      "seed": 1,
+      "arms": [
+        {
+          "policy": "monitor",
+          "correct": false,
+          "recovered": false,
+          "status": "failed_to_run",
+          "provenance": "reused",
+          "verdict": null,
+          "outcome_reason_code": "provider_or_model_budget",
+          "trace": [
+            {
+              "event": "monitor_step",
+              "step_num": 1,
+              "action": "scoped_read",
+              "operation": "rows",
+              "observation_available": true
+            },
+            {
+              "event": "monitor_step",
+              "step_num": 2,
+              "action": "scoped_read",
+              "operation": "rows",
+              "observation_available": true
+            },
+            {
+              "event": "monitor_step",
+              "step_num": 3,
+              "action": "scoped_read",
+              "operation": "count",
+              "observation_available": true
+            },
+            {
+              "event": "monitor_step",
+              "step_num": 4,
+              "decision": "final_answer_submitted"
+            }
+          ],
+          "framework_events": []
+        },
+        {
+          "policy": "enhanced",
+          "correct": true,
+          "recovered": true,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": "recovered",
+          "trace": [
+            {
+              "event": "tool",
+              "purpose": "retrieve",
+              "status": "invalid_json",
+              "elapsed_ms": 0.568,
+              "latency_ms": 0.2,
+              "seq": 1,
+              "targeted_ids": 0,
+              "call": {
+                "action": "page",
+                "tool": "projected_read"
+              }
+            },
+            {
+              "event": "transition",
+              "node": "verification",
+              "elapsed_ms": 0.599,
+              "seq": 2
+            },
+            {
+              "event": "diagnosis",
+              "cause": "invalid_json",
+              "verdict": "invalid",
+              "confidence": "confirmed",
+              "rows": 0,
+              "elapsed_ms": 0.624,
+              "seq": 3
+            },
+            {
+              "event": "transition",
+              "node": "recovery_planning",
+              "elapsed_ms": 0.633,
+              "seq": 4
+            },
+            {
+              "event": "plan",
+              "selected": "fallback",
+              "elapsed_ms": 0.753,
+              "seq": 5,
+              "candidates": [
+                "fallback"
+              ],
+              "strategies": [
+                {
+                  "estimated_calls": 1,
+                  "benefit": 9,
+                  "name": "fallback",
+                  "tool": "alternate_read"
+                }
+              ]
+            },
+            {
+              "event": "tool",
+              "purpose": "recovery",
+              "status": "ok",
+              "rows": 8,
+              "elapsed_ms": 6.352,
+              "latency_ms": 5.432,
+              "seq": 6,
+              "targeted_ids": 0,
+              "call": {
+                "action": "page",
+                "tool": "alternate_read"
+              }
+            },
+            {
+              "event": "transition",
+              "node": "verification",
+              "elapsed_ms": 6.42,
+              "seq": 7
+            },
+            {
+              "event": "tool",
+              "purpose": "evidence",
+              "status": "ok",
+              "count": 8,
+              "elapsed_ms": 8.992,
+              "latency_ms": 2.368,
+              "seq": 8,
+              "targeted_ids": 0,
+              "call": {
+                "action": "fingerprint",
+                "tool": "alternate_read"
+              }
+            },
+            {
+              "event": "evidence_accepted",
+              "action": "fingerprint",
+              "elapsed_ms": 9.003,
+              "seq": 9
+            },
+            {
+              "event": "diagnosis",
+              "cause": "scoped_evidence_agrees",
+              "verdict": "verified",
+              "confidence": "confirmed",
+              "rows": 8,
+              "elapsed_ms": 9.236,
+              "seq": 10
+            },
+            {
+              "event": "reconciled",
+              "before_rows": 0,
+              "after_rows": 8,
+              "elapsed_ms": 9.243,
+              "seq": 11
+            }
+          ],
+          "framework_events": []
+        }
+      ]
+    },
+    {
+      "scenario": "task_16",
+      "condition": "malformed_output",
+      "seed": 1,
+      "arms": [
+        {
+          "policy": "monitor",
+          "correct": true,
+          "recovered": true,
+          "status": "executed",
+          "provenance": "reused",
+          "verdict": null,
+          "outcome_reason_code": "monitor_final",
+          "trace": [
+            {
+              "event": "monitor_step",
+              "step_num": 1,
+              "action": "scoped_read",
+              "operation": "rows",
+              "observation_available": true
+            },
+            {
+              "event": "monitor_step",
+              "step_num": 2,
+              "action": "scoped_read",
+              "operation": "count",
+              "observation_available": true
+            },
+            {
+              "event": "monitor_step",
+              "step_num": 3,
+              "action": "scoped_read",
+              "operation": "evidence",
+              "observation_available": true
+            },
+            {
+              "event": "monitor_step",
+              "step_num": 4,
+              "final_answer_vetoed": true,
+              "decision": "answer_vetoed"
+            },
+            {
+              "event": "monitor_step",
+              "step_num": 5,
+              "decision": "final_answer_submitted"
+            }
+          ],
+          "framework_events": []
+        },
+        {
+          "policy": "enhanced",
+          "correct": true,
+          "recovered": true,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": "recovered",
+          "trace": [
+            {
+              "event": "tool",
+              "purpose": "retrieve",
+              "status": "invalid_json",
+              "elapsed_ms": 4.821,
+              "latency_ms": 4.493,
+              "seq": 1,
+              "targeted_ids": 0,
+              "call": {
+                "action": "page",
+                "tool": "projected_read"
+              }
+            },
+            {
+              "event": "transition",
+              "node": "verification",
+              "elapsed_ms": 4.853,
+              "seq": 2
+            },
+            {
+              "event": "diagnosis",
+              "cause": "invalid_json",
+              "verdict": "invalid",
+              "confidence": "confirmed",
+              "rows": 0,
+              "elapsed_ms": 4.875,
+              "seq": 3
+            },
+            {
+              "event": "transition",
+              "node": "recovery_planning",
+              "elapsed_ms": 4.883,
+              "seq": 4
+            },
+            {
+              "event": "plan",
+              "selected": "fallback",
+              "elapsed_ms": 5.044,
+              "seq": 5,
+              "candidates": [
+                "fallback"
+              ],
+              "strategies": [
+                {
+                  "estimated_calls": 1,
+                  "benefit": 9,
+                  "name": "fallback",
+                  "tool": "alternate_read"
+                }
+              ]
+            },
+            {
+              "event": "tool",
+              "purpose": "recovery",
+              "status": "ok",
+              "rows": 8,
+              "elapsed_ms": 7.181,
+              "latency_ms": 1.978,
+              "seq": 6,
+              "targeted_ids": 0,
+              "call": {
+                "action": "page",
+                "tool": "alternate_read"
+              }
+            },
+            {
+              "event": "transition",
+              "node": "verification",
+              "elapsed_ms": 7.242,
+              "seq": 7
+            },
+            {
+              "event": "tool",
+              "purpose": "evidence",
+              "status": "ok",
+              "count": 8,
+              "elapsed_ms": 9.627,
+              "latency_ms": 2.198,
+              "seq": 8,
+              "targeted_ids": 0,
+              "call": {
+                "action": "fingerprint",
+                "tool": "alternate_read"
+              }
+            },
+            {
+              "event": "evidence_accepted",
+              "action": "fingerprint",
+              "elapsed_ms": 9.638,
+              "seq": 9
+            },
+            {
+              "event": "diagnosis",
+              "cause": "scoped_evidence_agrees",
+              "verdict": "verified",
+              "confidence": "confirmed",
+              "rows": 8,
+              "elapsed_ms": 9.875,
+              "seq": 10
+            },
+            {
+              "event": "reconciled",
+              "before_rows": 0,
+              "after_rows": 8,
+              "elapsed_ms": 9.882,
+              "seq": 11
+            }
+          ],
+          "framework_events": []
+        }
+      ]
+    }
+  ],
+  "ToolMisuseBench": [
+    {
+      "scenario": "test_public_v2_retrieval_adversarial_error_medium_standard_00751",
+      "condition": "adversarial_error",
+      "seed": 0,
+      "arms": [
+        {
+          "policy": "native",
+          "correct": false,
+          "recovered": false,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": null,
+          "trace": [
+            {
+              "event": "tool",
+              "call": {
+                "action": "search_docs"
+              },
+              "status": "no error reported",
+              "requested_results": 5,
+              "query_present": true,
+              "result_count": 0
+            }
+          ],
+          "framework_events": []
+        },
+        {
+          "policy": "framework",
+          "correct": true,
+          "recovered": true,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": null,
+          "trace": [
+            {
+              "event": "tool",
+              "call": {
+                "action": "get_doc"
+              },
+              "status": "error reported",
+              "document_requested": true,
+              "error_code": "ambiguous_error"
+            },
+            {
+              "event": "tool",
+              "call": {
+                "action": "get_doc"
+              },
+              "status": "no error reported",
+              "document_requested": true,
+              "document_returned": true
+            }
+          ],
+          "framework_events": [
+            {
+              "event": "recovery",
+              "tool": "get_doc",
+              "cause": "ambiguous_error",
+              "strategy": "replay_authorized_request",
+              "elapsed_ms": 6141.347,
+              "seq": 1
+            },
+            {
+              "event": "validated",
+              "tool": "get_doc",
+              "completeness": "unavailable",
+              "elapsed_ms": 6141.447,
+              "seq": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "test_public_v2_retrieval_adversarial_error_easy_relaxed_00317",
+      "condition": "adversarial_error",
+      "seed": 0,
+      "arms": [
+        {
+          "policy": "native",
+          "correct": false,
+          "recovered": false,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": null,
+          "trace": [
+            {
+              "event": "tool",
+              "call": {
+                "action": "search_docs"
+              },
+              "status": "no error reported",
+              "requested_results": 5,
+              "query_present": true,
+              "result_count": 0
+            }
+          ],
+          "framework_events": []
+        },
+        {
+          "policy": "framework",
+          "correct": false,
+          "recovered": false,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": null,
+          "trace": [
+            {
+              "event": "tool",
+              "call": {
+                "action": "search_docs"
+              },
+              "status": "no error reported",
+              "requested_results": 5,
+              "query_present": true,
+              "result_count": 0
+            }
+          ],
+          "framework_events": [
+            {
+              "event": "validated",
+              "tool": "search_docs",
+              "completeness": "unavailable",
+              "elapsed_ms": 6271.596,
+              "seq": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "test_public_v2_retrieval_adversarial_error_easy_relaxed_00101",
+      "condition": "adversarial_error",
+      "seed": 0,
+      "arms": [
+        {
+          "policy": "native",
+          "correct": true,
+          "recovered": true,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": null,
+          "trace": [
+            {
+              "event": "tool",
+              "call": {
+                "action": "search_docs"
+              },
+              "status": "error reported",
+              "requested_results": 5,
+              "query_present": true,
+              "error_code": "ambiguous_error"
+            },
+            {
+              "event": "tool",
+              "call": {
+                "action": "search_docs"
+              },
+              "status": "no error reported",
+              "requested_results": 3,
+              "query_present": true,
+              "result_count": 1
+            }
+          ],
+          "framework_events": []
+        },
+        {
+          "policy": "framework",
+          "correct": true,
+          "recovered": true,
+          "status": "executed",
+          "provenance": "fresh_live",
+          "verdict": null,
+          "outcome_reason_code": null,
+          "trace": [
+            {
+              "event": "tool",
+              "call": {
+                "action": "search_docs"
+              },
+              "status": "error reported",
+              "requested_results": 5,
+              "query_present": true,
+              "error_code": "ambiguous_error"
+            },
+            {
+              "event": "tool",
+              "call": {
+                "action": "search_docs"
+              },
+              "status": "no error reported",
+              "requested_results": 5,
+              "query_present": true,
+              "result_count": 1
+            }
+          ],
+          "framework_events": [
+            {
+              "event": "recovery",
+              "tool": "search_docs",
+              "cause": "ambiguous_error",
+              "strategy": "replay_authorized_request",
+              "elapsed_ms": 6264.914,
+              "seq": 1
+            },
+            {
+              "event": "validated",
+              "tool": "search_docs",
+              "completeness": "unavailable",
+              "elapsed_ms": 6265.471,
+              "seq": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

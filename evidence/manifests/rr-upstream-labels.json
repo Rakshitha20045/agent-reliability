@@ -1,0 +1,10 @@
+{
+  "mode": "published_label_aggregation",
+  "sources": [
+    {
+      "artifact": "project/results/runs/retryrealistic-original-aggregate.json",
+      "sha256": "4e2073e9723d84e8c9a71e47334c20bc2351fa890beeea0ba2f81433fe5a428a"
+    }
+  ],
+  "scope": "Original benchmark source labels, no new model execution; study comparator only."
+}

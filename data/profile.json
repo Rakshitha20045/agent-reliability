@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "sheets": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "rows": {
+    "count": 1067371,
+    "first": "2009-12-01 07:45:00",
+    "last": "2011-12-09 12:50:00",
+    "missing_description": 4382,
+    "missing_customer_id": 243007,
+    "cancellations": 19494,
+    "negative_quantity": 22950,
+    "negative_price": 5,
+    "zero_price": 6202
+  },
+  "extra_duplicate_lines": 34335
+}

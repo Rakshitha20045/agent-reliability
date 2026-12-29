@@ -1,0 +1,24 @@
+{
+  "cohort": "toolmisuse-expansion-development",
+  "family": "toolmisusebench",
+  "mode": "live",
+  "target_scenarios": 12,
+  "observed_scenarios": 12,
+  "terminal_arms": 24,
+  "sources": [
+    {
+      "artifact": "audit/external-expansion-review/toolmisuse-dev-live-v2.jsonl",
+      "sha256": "2bdbbf005c774016bf4068ccfc59f2857d25012e1876910dea203e96d8dfd93e"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "b6ee3412f98d2058ee487e182a72b26c58046d51",
+      "protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "dataset_digest": "b03b394dbe3cec3630554ee199e1a6b10d24f0929f4c36ff9145e4032c414b1a",
+      "split": "dev",
+      "model": "openai/gpt-oss-120b"
+    }
+  ],
+  "scope": "Separate development, calibration or deterministic offline adapter check. No additional main live observations."
+}

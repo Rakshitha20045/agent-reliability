@@ -1,0 +1,81 @@
+{
+  "cohort": "toolmisuse-historical-batch2",
+  "family": "toolmisusebench",
+  "mode": "live",
+  "target_scenarios": 36,
+  "observed_scenarios": 14,
+  "terminal_arms": 28,
+  "sources": [
+    {
+      "artifact": "audit/toolmisuse-public-live-batch2/toolmisuse-main-batch2.jsonl",
+      "sha256": "5a8e6f8a3f4675ce8662a5a59ccfea0381be58126206368a676bb213996ec0f4"
+    },
+    {
+      "artifact": "audit/toolmisuse-public-live-batch2/frozen-plan.json",
+      "sha256": "05cb7034e7ec4e449079186ae11148c5aca007d2fdfdcc63153cd9fdfd1e76b4"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "b6ee3412f98d2058ee487e182a72b26c58046d51",
+      "protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "dataset_digest": "3cdc5838c114b5bad98cf6547ce7ca35b6eb44a14caa208ff2499e6edd96f8d9",
+      "split": "test_public",
+      "model": "openai/gpt-oss-120b",
+      "frozen_plan_sha256": "05cb7034e7ec4e449079186ae11148c5aca007d2fdfdcc63153cd9fdfd1e76b4",
+      "minimum_request_interval_seconds": 6.2
+    },
+    {
+      "project_protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "dataset_sha256": "ec853f3829ab9e217dbaa13c3f809273097adb2e92e00ae5fc60ed21de0bcab9",
+      "model": "openai/gpt-oss-120b",
+      "minimum_request_interval_seconds": 6.2,
+      "cases": [
+        "test_public_v2_retrieval_adversarial_error_easy_relaxed_00965",
+        "test_public_v2_retrieval_adversarial_error_easy_standard_00964",
+        "test_public_v2_retrieval_adversarial_error_hard_relaxed_01187",
+        "test_public_v2_retrieval_adversarial_error_hard_tight_00105",
+        "test_public_v2_retrieval_adversarial_error_medium_standard_00967",
+        "test_public_v2_retrieval_adversarial_error_medium_tight_00102",
+        "test_public_v2_retrieval_authz_easy_relaxed_00092",
+        "test_public_v2_retrieval_authz_easy_tight_01170",
+        "test_public_v2_retrieval_authz_hard_standard_00097",
+        "test_public_v2_retrieval_authz_hard_tight_00528",
+        "test_public_v2_retrieval_authz_medium_relaxed_00095",
+        "test_public_v2_retrieval_authz_medium_standard_00094",
+        "test_public_v2_retrieval_clean_easy_standard_00487",
+        "test_public_v2_retrieval_clean_easy_tight_00054",
+        "test_public_v2_retrieval_clean_hard_relaxed_01142",
+        "test_public_v2_retrieval_clean_hard_standard_00709",
+        "test_public_v2_retrieval_clean_medium_relaxed_00275",
+        "test_public_v2_retrieval_clean_medium_tight_00489",
+        "test_public_v2_retrieval_rate_limit_easy_relaxed_00290",
+        "test_public_v2_retrieval_rate_limit_easy_standard_00289",
+        "test_public_v2_retrieval_rate_limit_hard_relaxed_00080",
+        "test_public_v2_retrieval_rate_limit_hard_tight_00294",
+        "test_public_v2_retrieval_rate_limit_medium_standard_00292",
+        "test_public_v2_retrieval_rate_limit_medium_tight_00291",
+        "test_public_v2_retrieval_schema_drift_easy_relaxed_00299",
+        "test_public_v2_retrieval_schema_drift_easy_tight_00945",
+        "test_public_v2_retrieval_schema_drift_hard_standard_01168",
+        "test_public_v2_retrieval_schema_drift_hard_tight_01167",
+        "test_public_v2_retrieval_schema_drift_medium_relaxed_00734",
+        "test_public_v2_retrieval_schema_drift_medium_standard_00733",
+        "test_public_v2_retrieval_timeout_easy_standard_00712",
+        "test_public_v2_retrieval_timeout_easy_tight_00279",
+        "test_public_v2_retrieval_timeout_hard_relaxed_00503",
+        "test_public_v2_retrieval_timeout_hard_standard_00934",
+        "test_public_v2_retrieval_timeout_medium_relaxed_00500",
+        "test_public_v2_retrieval_timeout_medium_tight_00282"
+      ]
+    }
+  ],
+  "scope": "Historical live public retrieval cohort; separate schedule and source provenance.",
+  "evaluation_constraints": {
+    "model_tokens_per_arm": 9000,
+    "model_requests_per_arm": 8,
+    "deadline_seconds": 150,
+    "tool_budget": "native per-task caps",
+    "grader": "official ToolMisuseBench v0.2 retrieval grader"
+  }
+}

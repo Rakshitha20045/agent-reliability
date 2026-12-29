@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="772" viewBox="0 0 640 772" role="img" aria-labelledby="title desc">
+  <title id="title">Independent Source Verification</title>
+  <desc id="desc">The original Excel dataset feeds two paths: ingestion into PostgreSQL for REST and SQL retrieval, and direct workbook reading to build a reference manifest. Unsupported scopes or incompatible or unverifiable dataset versions lead to withholding. Matching evidence advances to final answer validation. A mismatch is diagnosed. Recovery is attempted only for a retrieval discrepancy supported by direct SQL evidence and an eligible strategy. Shared database corruption results in withholding.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526078"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; fill: #17243b; text-anchor: middle; }
+      .title { font-size: 30px; font-weight: 700; }
+      .label { font-size: 20px; font-weight: 700; }
+      .detail { font-size: 17px; }
+      .branch { font-size: 16px; font-weight: 700; }
+      .step { fill: #edf4ff; stroke: #7098d1; }
+      .decision { fill: #fff4db; stroke: #ae7c28; }
+      .success { fill: #e9f7ef; stroke: #4a936c; }
+      .failure { fill: #fff0f0; stroke: #b66b6b; }
+      .step, .decision, .success, .failure { stroke-width: 1.5; }
+      .line { fill: none; stroke: #526078; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="640" height="772" fill="#fff"/>
+  <text class="title" x="320" y="42">Independent Source Verification</text>
+
+  <g class="line">
+    <path d="M320 105V129H164V163"/>
+    <path d="M320 105V129H476V163"/>
+    <path d="M164 205V225"/>
+    <path d="M164 267V287"/>
+    <path d="M476 205V287"/>
+    <path d="M164 329V342H320V355"/>
+    <path d="M476 329V342H320V355"/>
+    <path d="M320 397V420"/>
+    <path d="M492 376H620V726H492"/>
+    <path d="M320 462V483"/>
+    <path d="M435 512H475"/>
+    <path d="M320 541V561"/>
+    <path d="M320 603V624"/>
+    <path d="M182 655H170"/>
+    <path d="M24 655H12V441H148"/>
+    <path d="M320 686V705"/>
+  </g>
+
+  <rect class="step" x="148" y="63" width="344" height="42" rx="9"/>
+  <text class="label" x="320" y="91">Original Excel Dataset</text>
+
+  <text class="branch" x="164" y="155">Database path</text>
+  <text class="branch" x="476" y="155">Independent reference path</text>
+  <rect class="step" x="39" y="163" width="250" height="42" rx="9"/>
+  <text class="label" x="164" y="191">Data Ingestion</text>
+  <rect class="step" x="39" y="225" width="250" height="42" rx="9"/>
+  <text class="label" x="164" y="253">PostgreSQL</text>
+  <rect class="step" x="39" y="287" width="250" height="42" rx="9"/>
+  <text class="label" x="164" y="315">REST and SQL Retrieval</text>
+  <rect class="step" x="351" y="163" width="250" height="42" rx="9"/>
+  <text class="label" x="476" y="191">Direct Excel Reading</text>
+  <rect class="step" x="351" y="287" width="250" height="42" rx="9"/>
+  <text class="label" x="476" y="315">Source Reference Manifest</text>
+
+  <rect class="step" x="148" y="355" width="344" height="42" rx="9"/>
+  <text class="label" x="320" y="383">Validate Scope and Dataset Version</text>
+  <text class="branch" x="550" y="368">Check fails</text>
+  <rect class="step" x="148" y="420" width="344" height="42" rx="9"/>
+  <text class="label" x="320" y="448">Compare Row Counts and Fingerprints</text>
+
+  <path class="decision" d="M320 483L435 512L320 541L205 512Z"/>
+  <text class="label" x="320" y="519">Evidence Matches?</text>
+  <text class="branch" x="455" y="504">Yes</text>
+  <rect class="success" x="475" y="483" width="128" height="58" rx="9"/>
+  <text class="detail" x="539" y="507" font-weight="700">Final Answer</text>
+  <text class="detail" x="539" y="528" font-weight="700">Validation</text>
+
+  <text class="branch" x="342" y="555">No</text>
+  <rect class="step" x="148" y="561" width="344" height="42" rx="9"/>
+  <text class="label" x="320" y="589">Diagnose Discrepancy</text>
+
+  <path class="decision" d="M320 624L458 655L320 686L182 655Z"/>
+  <text class="detail" x="320" y="652" font-weight="700">Recoverable Retrieval</text>
+  <text class="detail" x="320" y="672" font-weight="700">Failure?</text>
+  <text class="branch" x="174" y="644">Yes</text>
+  <rect class="step" x="24" y="628" width="146" height="54" rx="9"/>
+  <text class="detail" x="97" y="650" font-weight="700">Recover and</text>
+  <text class="detail" x="97" y="671" font-weight="700">Revalidate</text>
+
+  <text class="branch" x="342" y="701">No</text>
+  <rect class="failure" x="148" y="705" width="344" height="48" rx="9"/>
+  <text class="label" x="320" y="726">Withhold Answer</text>
+  <text class="detail" x="320" y="746">Shared corruption or insufficient evidence</text>
+</svg>

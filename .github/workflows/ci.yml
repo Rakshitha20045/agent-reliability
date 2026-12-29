@@ -1,0 +1,25 @@
+name: Checks
+on:
+  pull_request:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      # The verifier is checksum-bound. Verify its bytes without reformatting it.
+      - run: uv run --locked ruff check --extend-exclude evidence/verify.py .
+      - run: uv run --locked ruff format --check --extend-exclude evidence/verify.py .
+      - run: uv run --locked python evidence/verify.py
+      - run: docker compose up -d --wait
+      - run: uv run --locked python -m agent_reliability.ingest
+      - run: docker compose --profile api up -d --build --wait api
+      - run: uv run --locked pytest -q
+        env:
+          RUN_RETAIL_INTEGRATION: "1"
+          TEST_RETAIL_API_URL: http://127.0.0.1:8000
+      - run: docker compose --profile api logs db api
+        if: failure()

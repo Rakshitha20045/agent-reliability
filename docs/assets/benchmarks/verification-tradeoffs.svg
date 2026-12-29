@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 619" width="680" height="619" role="img" aria-labelledby="title desc">
+<title id="title">Verification trade-offs</title><desc id="desc">Adaptive verification uses fewer evidence calls; independent source checks detect more unsafe cases while adding verification time.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#000000" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="680" height="619" fill="#FFFFFF" stroke="none"/>
+<text x="26" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#000000" text-anchor="start">Verification trade-offs</text>
+<text x="26" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#000000" text-anchor="start">Adaptive evidence selection and independent source checks</text>
+<text x="26" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#000000" text-anchor="start">A · Dense vs Adaptive Verification</text>
+<text x="26" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">Cohort</text>
+<text x="342" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="start">Mean evidence calls</text>
+<text x="640" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#000000" text-anchor="end">Exact task success</text>
+<rect x="26" y="137" width="628" height="1" fill="#E5E7EB" stroke="none"/>
+<text x="39" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">Deterministic</text>
+<rect x="344" y="153" width="9" height="9" fill="#9CA3AF" stroke="none"/>
+<text x="359" y="163" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#000000" text-anchor="start">1.90</text>
+<rect x="421" y="153" width="9" height="9" fill="#2563EB" stroke="none"/>
+<text x="436" y="163" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#000000" text-anchor="start">1.10</text>
+<text x="640" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="end">19/20 → 19/20</text>
+<rect x="26" y="190" width="628" height="1" fill="#E5E7EB" stroke="none"/>
+<text x="39" y="217" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">Live development</text>
+<rect x="344" y="206" width="9" height="9" fill="#9CA3AF" stroke="none"/>
+<text x="359" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#000000" text-anchor="start">2.00</text>
+<rect x="421" y="206" width="9" height="9" fill="#2563EB" stroke="none"/>
+<text x="436" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#000000" text-anchor="start">1.42</text>
+<text x="640" y="217" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="end">12/12 → 12/12</text>
+<rect x="26" y="243" width="628" height="1" fill="#E5E7EB" stroke="none"/>
+<text x="39" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">Live held-out</text>
+<rect x="344" y="259" width="9" height="9" fill="#9CA3AF" stroke="none"/>
+<text x="359" y="269" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#000000" text-anchor="start">2.00</text>
+<rect x="421" y="259" width="9" height="9" fill="#2563EB" stroke="none"/>
+<text x="436" y="269" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#000000" text-anchor="start">1.45</text>
+<text x="640" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="end">11/11 → 11/11</text>
+<rect x="26" y="295" width="9" height="9" fill="#9CA3AF" stroke="none"/>
+<text x="41" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="start">Dense</text>
+<rect x="111" y="295" width="9" height="9" fill="#2563EB" stroke="none"/>
+<text x="126" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="start">Adaptive</text>
+<text x="26" y="329" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#000000" text-anchor="start">Held-out p95 runtime: 79 ms higher with adaptive policy.</text>
+<text x="26" y="369" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#000000" text-anchor="start">B · Independent workbook reference</text>
+<rect x="411" y="358" width="9" height="9" fill="#9CA3AF" stroke="none"/>
+<text x="426" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="start">Off</text>
+<rect x="539" y="358" width="9" height="9" fill="#2563EB" stroke="none"/>
+<text x="554" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="start">On</text>
+<rect x="26" y="375" width="628" height="1" fill="#E5E7EB" stroke="none"/>
+<text x="39" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">Unsafe cases detected</text>
+<text x="426" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">1/7</text>
+<text x="554" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="start">7/7</text>
+<rect x="26" y="429" width="628" height="1" fill="#E5E7EB" stroke="none"/>
+<text x="39" y="457" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">Clean false positives</text>
+<text x="426" y="457" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">0/2</text>
+<text x="554" y="457" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="start">0/2</text>
+<rect x="26" y="483" width="628" height="1" fill="#E5E7EB" stroke="none"/>
+<text x="39" y="511" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">Healthy-case median (ms)</text>
+<text x="426" y="511" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">130.710</text>
+<text x="554" y="511" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="start">372.282</text>
+<text x="26" y="565" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000" text-anchor="start">6 unsafe results were withheld; missing data was not restored.</text>
+<text x="26" y="591" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#000000" text-anchor="start">Healthy timing: ten alternated repeats per arm in disposable PostgreSQL.</text>
+</svg>

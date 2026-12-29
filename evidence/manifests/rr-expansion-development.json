@@ -1,0 +1,25 @@
+{
+  "cohort": "rr-expansion-development",
+  "family": "retryrealistic",
+  "mode": "live",
+  "target_scenarios": 5,
+  "observed_scenarios": 5,
+  "terminal_arms": 10,
+  "sources": [
+    {
+      "artifact": "audit/external-expansion-review/retryrealistic-dev-live-v2.jsonl",
+      "sha256": "a3e8cce02ce057b2bd49d45cc47b65f6c23ec043bf8e20d0dde86fb926f4d950"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "protocol": "c9bb09a2e14704d5c1e805e4622591415822eef73be2691b60e14345c583d13f",
+      "split": "dev",
+      "model": "openai/gpt-oss-120b",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    }
+  ],
+  "scope": "Separate development, calibration or deterministic offline adapter check. No additional main live observations."
+}

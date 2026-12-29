@@ -1,0 +1,35 @@
+{
+  "cohort": "rr-early-heldout",
+  "family": "retryrealistic",
+  "mode": "live",
+  "target_scenarios": null,
+  "observed_scenarios": 24,
+  "terminal_arms": 48,
+  "sources": [
+    {
+      "artifact": "project/results/runs/retryrealistic-heldout-seed1-v1.jsonl",
+      "sha256": "b4f2cdfecf781ed4bba27cbd015f5da9f29ffe478f5723c23587da4742472963"
+    },
+    {
+      "artifact": "project/results/runs/retryrealistic-heldout-seed2-v1.jsonl",
+      "sha256": "86cd29c6aa6b4fd5649e2d810259022c9f4aba2fa27c4eb451072b2ef7536a48"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "split": "heldout",
+      "model": "openai/gpt-oss-120b",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    },
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "split": "heldout",
+      "model": "openai/gpt-oss-120b",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    }
+  ],
+  "scope": "Early separate feasibility protocol. Saved terminal outcomes as recorded. Do not pool with main or infer protocol-valid exclusions from this export."
+}

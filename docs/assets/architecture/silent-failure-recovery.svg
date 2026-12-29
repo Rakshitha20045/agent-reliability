@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="643" viewBox="0 0 680 643" role="img" aria-labelledby="title desc">
+  <title id="title">Silent Failure Detection and Recovery</title>
+  <desc id="desc">Six steps from a controlled fixture without live inference. REST returned 473 records, SQL evidence identified 675 expected, and the SQL fallback recovered and verified the full collection.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526078"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; fill: #17243b; text-anchor: middle; }
+      .title { font-size: 30px; font-weight: 700; }
+      .label { font-size: 20px; font-weight: 700; }
+      .detail { font-size: 17px; }
+      .branch { font-size: 17px; font-weight: 700; }
+      .step { fill: #edf4ff; stroke: #7098d1; }
+      .decision { fill: #fff4db; stroke: #ae7c28; }
+      .success { fill: #e9f7ef; stroke: #4a936c; }
+      .failure { fill: #fff0f0; stroke: #b66b6b; }
+      .step, .decision, .success, .failure { stroke-width: 1.5; }
+      .line { fill: none; stroke: #526078; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+      .optional { stroke-dasharray: 5 4; }
+      .exchange { marker-start: url(#arrow); }
+      .foot { font-size: 15px; }
+    </style>
+  </defs>
+  <rect width="680" height="643" fill="#fff"/>
+  <text class="title" x="340" y="43">Silent Failure Detection and Recovery</text>
+  <path class="line" d="M340 156V177"/>
+  <path class="line" d="M340 238V259"/>
+  <path class="line" d="M340 320V341"/>
+  <path class="line" d="M340 402V423"/>
+  <path class="line" d="M340 484V505"/>
+  <text class="detail" x="340" y="73">Controlled fixture-agent test · no live LLM inference</text>
+  <rect class="step" x="80" y="95" width="520" height="61" rx="9"/>
+  <text class="label" x="340" y="120">1. Request Retail Records</text>
+  <text class="detail" x="340" y="143">France · January 2011</text>
+  <rect class="step" x="80" y="177" width="520" height="61" rx="9"/>
+  <text class="label" x="340" y="202">2. Retrieve from REST</text>
+  <text class="detail" x="340" y="225">Status OK · 473 records returned · no next page</text>
+  <rect class="decision" x="80" y="259" width="520" height="61" rx="9"/>
+  <text class="label" x="340" y="284">3. Detect Missing Records</text>
+  <text class="detail" x="340" y="307">SQL fingerprint confirms 675 expected · 202 missing</text>
+  <rect class="step" x="80" y="341" width="520" height="61" rx="9"/>
+  <text class="label" x="340" y="366">4. Recover with SQL Fallback</text>
+  <text class="detail" x="340" y="389">Retrieve the complete collection through the alternate path</text>
+  <rect class="success" x="80" y="423" width="520" height="61" rx="9"/>
+  <text class="label" x="340" y="448">5. Revalidate the Collection</text>
+  <text class="detail" x="340" y="471">473 → 675 records · scoped fingerprint agrees</text>
+  <rect class="success" x="80" y="505" width="520" height="61" rx="9"/>
+  <text class="label" x="340" y="530">6. Validate the Final Answer</text>
+  <text class="detail" x="340" y="553">675 records · answer verified · run recovered</text>
+  <text class="foot" x="340" y="595">REST and SQL share PostgreSQL. Excel verification was inactive.</text>
+  <text class="foot" x="340" y="621">Trace reference: retail_02 | Fault: omit_30 | Policy: B5</text>
+</svg>

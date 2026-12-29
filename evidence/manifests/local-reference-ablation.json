@@ -1,0 +1,20 @@
+{
+  "cohort": "local-reference-ablation",
+  "family": "local",
+  "mode": "deterministic_or_label_reference",
+  "target_scenarios": 14,
+  "observed_scenarios": 14,
+  "terminal_arms": 56,
+  "sources": [
+    {
+      "artifact": "audit/phase1-deterministic/retail-matrix.jsonl",
+      "sha256": "638178b8624099b8c5274d53a914128cfe209844e94d09e0d33bdfbebaceecd5"
+    },
+    {
+      "artifact": "project/PHASE_1_DETERMINISTIC_REEVALUATION_REPORT.md",
+      "sha256": "406475f4c01bf1a0de93021d2ecffcb982059ee2e302b0c0327ba7e04c17d243"
+    }
+  ],
+  "configuration": null,
+  "scope": "Current controlled retail fixture matrix; source-reference ablation restricts both modes to supported scenarios."
+}

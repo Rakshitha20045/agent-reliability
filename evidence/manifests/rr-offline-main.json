@@ -1,0 +1,37 @@
+{
+  "cohort": "rr-offline-main",
+  "family": "retryrealistic",
+  "mode": "deterministic_or_label_reference",
+  "target_scenarios": 60,
+  "observed_scenarios": 60,
+  "terminal_arms": 60,
+  "sources": [
+    {
+      "artifact": "audit/phase1-deterministic/rr-main-offline-seed-1.jsonl",
+      "sha256": "fbb75d9472eb0dd1dc41fc7253694991073fdc969a0e2ba29ba3405fa41d6460"
+    },
+    {
+      "artifact": "audit/phase1-deterministic/rr-main-offline-seed-2.jsonl",
+      "sha256": "51da92ed69049714509861ffc6b67fefee7c19e15c14ab000151e2ad8c170141"
+    }
+  ],
+  "configuration": [
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "protocol": "a361411999ef218686c101a300b0efe6739f08d473c791515b9ced58bd3cad58",
+      "split": "heldout",
+      "model": "none; native fault and adapter checks",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    },
+    {
+      "upstream": "9011bd626e76ec22c361d00d7d339b1e4eec82ca",
+      "protocol": "a361411999ef218686c101a300b0efe6739f08d473c791515b9ced58bd3cad58",
+      "split": "heldout",
+      "model": "none; native fault and adapter checks",
+      "controlled_first_action": "scoped_read rows",
+      "tool_limit": 5
+    }
+  ],
+  "scope": "Separate development, calibration or deterministic offline adapter check. No additional main live observations."
+}

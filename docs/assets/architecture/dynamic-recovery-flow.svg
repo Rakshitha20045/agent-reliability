@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="744" viewBox="0 0 640 744" role="img" aria-labelledby="title desc">
+  <title id="title">Dynamic Recovery Planning</title>
+  <desc id="desc">A detected failure is diagnosed. The planner identifies and filters recovery strategies. With no eligible strategy, it withholds the answer. Otherwise it selects and executes a strategy, then revalidates the data. Verified data goes to final answer validation. A failed revalidation returns to diagnosis with the latest observation and remaining budget.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526078"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; fill: #17243b; text-anchor: middle; }
+      .title { font-size: 30px; font-weight: 700; }
+      .label { font-size: 20px; font-weight: 700; }
+      .detail { font-size: 17px; }
+      .branch { font-size: 17px; font-weight: 700; }
+      .step { fill: #edf4ff; stroke: #7098d1; }
+      .decision { fill: #fff4db; stroke: #ae7c28; }
+      .success { fill: #e9f7ef; stroke: #4a936c; }
+      .failure { fill: #fff0f0; stroke: #b66b6b; }
+      .step, .decision, .success, .failure { stroke-width: 1.5; }
+      .line { fill: none; stroke: #526078; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="640" height="744" fill="#fff"/>
+  <text class="title" x="320" y="42">Dynamic Recovery Planning</text>
+
+  <g class="line">
+    <path d="M274 103V121"/>
+    <path d="M274 165V183"/>
+    <path d="M274 265V283"/>
+    <path d="M274 365V383"/>
+    <path d="M274 455V481"/>
+    <path d="M412 419H472"/>
+    <path d="M274 523V541"/>
+    <path d="M274 583V601"/>
+    <path d="M274 643V659"/>
+    <path d="M162 682H45V143H82"/>
+  </g>
+
+  <rect class="failure" x="82" y="61" width="384" height="42" rx="9"/>
+  <text class="label" x="274" y="89">Failure Detected</text>
+  <rect class="step" x="82" y="121" width="384" height="44" rx="9"/>
+  <text class="label" x="274" y="150">Diagnose Failure</text>
+
+  <rect class="step" x="82" y="183" width="384" height="82" rx="9"/>
+  <text class="label" x="274" y="209">Identify Recovery Strategies</text>
+  <text class="detail" x="274" y="232">Retry · Retrieve Missing Records</text>
+  <text class="detail" x="274" y="253">Continue Pagination · Switch to Alternate Tool</text>
+
+  <rect class="step" x="82" y="283" width="384" height="82" rx="9"/>
+  <text class="label" x="274" y="309">Filter Strategies</text>
+  <text class="detail" x="274" y="332">Tool availability · Permissions</text>
+  <text class="detail" x="274" y="353">Remaining budget · Previous attempts</text>
+
+  <path class="decision" d="M274 383L412 419L274 455L136 419Z"/>
+  <text class="label" x="274" y="415">Eligible Strategy</text>
+  <text class="label" x="274" y="438">Available?</text>
+  <text class="branch" x="443" y="411">No</text>
+  <text class="branch" x="299" y="474">Yes</text>
+  <rect class="failure" x="472" y="397" width="153" height="44" rx="9"/>
+  <text class="label" x="549" y="426" style="font-size:18px">Withhold Answer</text>
+
+  <rect class="step" x="82" y="481" width="384" height="42" rx="9"/>
+  <text class="label" x="274" y="509">Select Recovery Strategy</text>
+  <rect class="step" x="82" y="541" width="384" height="42" rx="9"/>
+  <text class="label" x="274" y="569">Execute Recovery Strategy</text>
+  <rect class="step" x="82" y="601" width="384" height="42" rx="9"/>
+  <text class="label" x="274" y="629">Revalidate Retrieved Data</text>
+
+  <path class="decision" d="M274 659L386 682L274 705L162 682Z"/>
+  <text class="label" x="274" y="689">Data Verified?</text>
+  <text class="branch" x="139" y="674">No</text>
+  <text class="branch" x="419" y="673">Yes</text>
+  <path class="line" d="M386 682H444"/>
+  <rect class="success" x="444" y="653" width="181" height="58" rx="9"/>
+  <text class="label" x="535" y="677" style="font-size:18px">Final Answer</text>
+  <text class="label" x="535" y="699" style="font-size:18px">Validation</text>
+</svg>
