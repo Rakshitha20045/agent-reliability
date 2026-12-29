@@ -1,5 +1,7 @@
 # AI Agent Reliability & Recovery Framework
 
+[![Live Demo on Streamlit](https://img.shields.io/badge/Live%20Demo-Streamlit-694A47?style=flat-square&logo=streamlit&logoColor=white)](https://agent-reliability-framework.streamlit.app/)
+
 **Evidence-based recovery for read-only AI agents.** The framework intercepts tool calls, checks for successful-looking failures, and chooses a bounded recovery strategy based on what it finds. It rechecks recovered data and can withhold a verified answer when the available evidence is insufficient.
 
 `agent-reliability` uses Python, LangGraph and Pydantic for orchestration and contracts, FastAPI and PostgreSQL for retail retrieval, Groq GPT-OSS-120B for live model decisions, and Streamlit for saved-trace playback. Its application scope is registered, read-only retail REST and SQL operations.
@@ -12,7 +14,7 @@
 | ToolMisuseBench task completion | **58.2% → 81.6%** (57/98 → 80/98) | Native baseline vs enhanced framework on 98 of 324 eligible public retrieval tasks. |
 | RetryRealistic token use | **86.2% fewer reported tokens** (251,200 → 34,651) | Same 60 adapted scenarios, comparing recorded historical Monitor usage with enhanced execution. |
 
-[Complete benchmark results](docs/results.md) · [Verified benchmark evidence](evidence/index.md) · [Try the offline demo](#framework-demonstrations)
+[Complete benchmark results](docs/results.md) · [Verified benchmark evidence](evidence/index.md) · [Open the live demo](https://agent-reliability-framework.streamlit.app/) · [Try the offline demo](#framework-demonstrations)
 
 ## The problem: successful calls can return incomplete data
 
@@ -99,7 +101,7 @@ This saved-trace playback shows a controlled fixture-agent run on retail data. R
 
 [Recovery replanning](docs/assets/demo/dynamic-recovery.gif) · [Workbook evidence reconstruction](docs/assets/demo/independent-source-verification.gif) · [Safe termination](docs/assets/demo/safe-termination.gif) · [Saved live LLM run](docs/assets/demo/live-llm-execution.gif)
 
-To inspect the original timeline, start the [offline viewer](#quick-start), upload the [fixture JSONL](results/validation/examples.jsonl), and choose `retail_02 / omit_30 / B5`. The persistent-failure case is in the same file.
+To inspect the original timeline, open the [live demo](https://agent-reliability-framework.streamlit.app/) or start the [offline viewer](#quick-start), upload the [fixture JSONL](results/validation/examples.jsonl), and choose `retail_02 / omit_30 / B5`. The persistent-failure case is in the same file.
 
 ## Quick start
 
@@ -112,7 +114,7 @@ uv sync --locked
 uv run --locked streamlit run demo.py
 ```
 
-Open the Streamlit URL and choose **Interactive Execution Lab → Explore a saved run**. Play the missing-record recovery to follow the tool response, evidence check, and fallback. To execute the framework yourself, choose **Run a new controlled test → Missing rows → Run comparison**. **Benchmark Explorer** compares the two external studies and includes selected saved case playbacks. [Showcase guide](docs/demo.md)
+Open the [live demo](https://agent-reliability-framework.streamlit.app/) or the local Streamlit URL and choose **Interactive Execution Lab → Explore a saved run**. Play the missing-record recovery to follow the tool response, evidence check, and fallback. To execute the framework yourself, choose **Run a new controlled test → Missing rows → Run comparison**. **Benchmark Explorer** compares the two external studies and includes selected saved case playbacks. [Showcase guide](docs/demo.md)
 
 **Streamlit Community Cloud.** Select the published release branch, set the main file to `demo.py`, and select Python 3.13 in Advanced settings. Leave Secrets empty for this showcase. The root `uv.lock` supplies Streamlit and Altair. The showcase uses the included fixtures and evidence. [Community Cloud deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 
